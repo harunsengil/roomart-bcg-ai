@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T00:11:06.849397+00:00",
+    "generated_at": "2026-12-03T05:27:39.675417+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "trendyol",
@@ -50,8 +50,8 @@
           "price_final": false
         },
         "n11": {
-          "price": 4590.9,
-          "list_price": 4590.9,
+          "price": 4599.9,
+          "list_price": 4599.9,
           "url": "https://www.n11.com/urun/drop-fume-camli-makyaj-masasi-tek-cekmeceli-taki-duzenleyici-mat-beyaz-25-mm-120-cm-156423656",
           "on_sale": true,
           "price_final": false
@@ -75,8 +75,8 @@
       ],
       "platform_count": 5,
       "price_min": 4299.9,
-      "price_max": 4590.9,
-      "price_spread_pct": 6.8,
+      "price_max": 4599.9,
+      "price_spread_pct": 7.0,
       "price_conflict": true
     },
     "058.12.140.02.00": {
