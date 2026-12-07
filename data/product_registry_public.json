@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T14:38:49.614892+00:00",
+    "generated_at": "2026-12-07T17:27:21.236568+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "trendyol",
@@ -16,7 +16,7 @@
       "shopify": 794,
       "hb": 1008,
       "n11": 769,
-      "koctas": 514
+      "koctas": 510
     },
     "price_conflict_count": 908,
     "public_safe": true,
@@ -30890,7 +30890,7 @@
       "platforms": {
         "trendyol": {
           "price": 649.97,
-          "list_price": 1949.9,
+          "list_price": 0,
           "url": "https://www.trendyol.com/roomart/bt104-kromlu-lavabo-bataryasi-sifon-hediyeli-p-797330169?merchantId=362387&filterOverPriceListings=false",
           "on_sale": false,
           "price_final": true
@@ -34201,7 +34201,7 @@
           "price": 899.9,
           "list_price": 899.9,
           "url": "https://www.trendyol.com/roomart/metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-atlantik-c-am-p-684232600?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": true
         },
         "shopify": {
@@ -34246,7 +34246,7 @@
           "price": 959.9,
           "list_price": 959.9,
           "url": "https://www.trendyol.com/roomart/rt4-metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-atlantik-c-am-p-684213881?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": true
         },
         "shopify": {
@@ -34286,7 +34286,7 @@
           "price": 599.9,
           "list_price": 599.9,
           "url": "https://www.trendyol.com/roomart/metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-atlantik-c-am-p-684209862?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": true
         },
         "shopify": {
@@ -34326,7 +34326,7 @@
           "price": 549.9,
           "list_price": 549.9,
           "url": "https://www.trendyol.com/roomart/metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-atlantik-c-am-p-684199346?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": true
         },
         "shopify": {
@@ -42280,7 +42280,7 @@
           "price": 959.9,
           "list_price": 959.9,
           "url": "https://www.trendyol.com/banos/roomart-rt4-metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-beyaz-p-31882945?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": true
         },
         "hb": {
@@ -42296,24 +42296,16 @@
           "url": "https://www.n11.com/urun/banos-rt4-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-18441297",
           "on_sale": true,
           "price_final": true
-        },
-        "koctas": {
-          "price": 959.9,
-          "list_price": 959.9,
-          "url": "https://www.koctas.com.tr/metal-cerceveli-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-rt4/p/1000452572?shop=2262",
-          "on_sale": true,
-          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
         "hb",
-        "koctas",
         "n11",
         "trendyol"
       ],
-      "platform_count": 4,
+      "platform_count": 3,
       "price_min": 863.91,
       "price_max": 959.9,
       "price_spread_pct": 11.1,
@@ -42408,7 +42400,7 @@
           "price": 899.9,
           "list_price": 899.9,
           "url": "https://www.trendyol.com/banos/rt3-metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-beyaz-p-31882980?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": true
         },
         "hb": {
@@ -42424,24 +42416,16 @@
           "url": "https://www.n11.com/urun/banos-rt3-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-5346114",
           "on_sale": true,
           "price_final": true
-        },
-        "koctas": {
-          "price": 899.9,
-          "list_price": 899.9,
-          "url": "https://www.koctas.com.tr/metal-cerceveli-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-rt3/p/1000452811?shop=2262",
-          "on_sale": true,
-          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
         "hb",
-        "koctas",
         "n11",
         "trendyol"
       ],
-      "platform_count": 4,
+      "platform_count": 3,
       "price_min": 809.91,
       "price_max": 964.9,
       "price_spread_pct": 19.1,
@@ -42536,7 +42520,7 @@
           "price": 549.9,
           "list_price": 549.9,
           "url": "https://www.trendyol.com/banos/roomart-rt2-metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-beyaz-p-31882660?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": true
         },
         "hb": {
@@ -42552,24 +42536,16 @@
           "url": "https://www.n11.com/urun/banos-rt2-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-18441270",
           "on_sale": true,
           "price_final": true
-        },
-        "koctas": {
-          "price": 549.9,
-          "list_price": 549.9,
-          "url": "https://www.koctas.com.tr/metal-cerceveli-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-rt2/p/1000452814?shop=2262",
-          "on_sale": true,
-          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
         "hb",
-        "koctas",
         "n11",
         "trendyol"
       ],
-      "platform_count": 4,
+      "platform_count": 3,
       "price_min": 494.91,
       "price_max": 549.9,
       "price_spread_pct": 11.1,
@@ -50486,7 +50462,7 @@
           "price": 599.9,
           "list_price": 599.9,
           "url": "https://www.trendyol.com/banos/metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-beyaz-p-31882679?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": true
         },
         "hb": {
@@ -50502,24 +50478,16 @@
           "url": "https://www.n11.com/urun/banos-rt1-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-18439557",
           "on_sale": true,
           "price_final": true
-        },
-        "koctas": {
-          "price": 599.9,
-          "list_price": 599.9,
-          "url": "https://www.koctas.com.tr/metal-cerceveli-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-rt1/p/1000452573?shop=2262",
-          "on_sale": true,
-          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
         "hb",
-        "koctas",
         "n11",
         "trendyol"
       ],
-      "platform_count": 4,
+      "platform_count": 3,
       "price_min": 563.11,
       "price_max": 604.9,
       "price_spread_pct": 7.4,
