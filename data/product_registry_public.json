@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T17:27:21.236568+00:00",
+    "generated_at": "2026-12-08T17:03:03.302018+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "trendyol",
@@ -9,10 +9,10 @@
       "n11",
       "koctas"
     ],
-    "total_products": 1268,
+    "total_products": 1276,
     "multi_platform_count": 1098,
     "by_platform_count": {
-      "trendyol": 1115,
+      "trendyol": 1123,
       "shopify": 794,
       "hb": 1008,
       "n11": 769,
@@ -23,6 +23,198 @@
     "note": "Ciro/satış YOK — yalnız public fiyat+yorum+url."
   },
   "products": {
+    "064.06.180.01.61": {
+      "stock_code": "064.06.180.01.61",
+      "name": "Banyo Dolabı , Kurutma Makinesi Dolabı , Çamaşır Makinesi Dolabı 180 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 3249.9,
+          "list_price": 3249.9,
+          "url": "https://www.trendyol.com/roomart/banyo-dolabi-kurutma-makinesi-dolabi-c-amas-ir-makinesi-dolabi-180-cm-p-1266057879?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.06.180.56.00": {
+      "stock_code": "064.06.180.56.00",
+      "name": "Banyo Dolabı , Kurutma Makinesi Dolabı , Çamaşır Makinesi Dolabı 180 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 3249.9,
+          "list_price": 3249.9,
+          "url": "https://www.trendyol.com/roomart/banyo-dolabi-kurutma-makinesi-dolabi-c-amas-ir-makinesi-dolabi-180-cm-p-1266056703?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.06.180.51.00": {
+      "stock_code": "064.06.180.51.00",
+      "name": "Banyo Dolabı , Kurutma Makinesi Dolabı , Çamaşır Makinesi Dolabı 180 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 3249.9,
+          "list_price": 3249.9,
+          "url": "https://www.trendyol.com/roomart/banyo-dolabi-kurutma-makinesi-dolabi-c-amas-ir-makinesi-dolabi-180-cm-p-1266054331?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.06.180.05.00": {
+      "stock_code": "064.06.180.05.00",
+      "name": "Banyo Dolabı , Kurutma Makinesi Dolabı , Çamaşır Makinesi Dolabı 180 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 3249.9,
+          "list_price": 3249.9,
+          "url": "https://www.trendyol.com/roomart/banyo-dolabi-kurutma-makinesi-dolabi-c-amas-ir-makinesi-dolabi-180-cm-p-1266053503?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.23.183.51.00": {
+      "stock_code": "063.23.183.51.00",
+      "name": "Çamaşır Makinesi Dolabı , Kurutma Makinesi Dolabı , Banyo Dolabı 185 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 6249.9,
+          "list_price": 6249.9,
+          "url": "https://www.trendyol.com/roomart/c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-185-cm-p-1265945330?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 6249.9,
+      "price_max": 6249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.23.183.05.00": {
+      "stock_code": "063.23.183.05.00",
+      "name": "Çamaşır Makinesi Dolabı , Kurutma Makinesi Dolabı , Banyo Dolabı 185 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 6249.9,
+          "list_price": 6249.9,
+          "url": "https://www.trendyol.com/roomart/c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-185-cm-p-1265943118?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 6249.9,
+      "price_max": 6249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.23.183.56.00": {
+      "stock_code": "063.23.183.56.00",
+      "name": "Çamaşır Makinesi Dolabı , Kurutma Makinesi Dolabı , Banyo Dolabı 185 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 6249.9,
+          "list_price": 6249.9,
+          "url": "https://www.trendyol.com/roomart/c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-185-cm-p-1265942232?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 6249.9,
+      "price_max": 6249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.23.183.01.00": {
+      "stock_code": "063.23.183.01.00",
+      "name": "Çamaşır Makinesi Dolabı , Kurutma Makinesi Dolabı , Banyo Dolabı 185 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 6249.9,
+          "list_price": 6249.9,
+          "url": "https://www.trendyol.com/roomart/c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-185-cm-p-1265941599?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 6249.9,
+      "price_max": 6249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
     "062.13.120.01.00": {
       "stock_code": "062.13.120.01.00",
       "name": "Drop Füme Camlı , Makyaj Masası , Tek Çekmeceli , Takı Düzenleyici Mat Beyaz 25 mm 120 cm",
