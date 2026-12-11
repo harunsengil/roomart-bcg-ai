@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T21:13:22.531451+00:00",
+    "generated_at": "2026-12-11T22:18:14.628288+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "trendyol",
@@ -16,7 +16,7 @@
       "shopify": 794,
       "hb": 1008,
       "n11": 769,
-      "koctas": 510
+      "koctas": 514
     },
     "price_conflict_count": 908,
     "public_safe": true,
@@ -6356,30 +6356,6 @@
       "price_spread_pct": 19.0,
       "price_conflict": true
     },
-    "2987": {
-      "stock_code": "2987",
-      "name": "Dubai Sepetli Mdflam Banyo Dolabı, Lavabolu Banyo Alt Dolabı + Aynalı Banyo Üst Dolabı Takımı",
-      "category": "Banyo Dolabı",
-      "platforms": {
-        "trendyol": {
-          "price": 9699.9,
-          "list_price": 9699.9,
-          "url": "https://www.trendyol.com/roomart/dubai-sepetli-mdflam-banyo-dolabi-lavabolu-banyo-alt-dolabi-aynali-banyo-u-st-dolabi-takimi-p-971265578?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "trendyol"
-      ],
-      "platform_count": 1,
-      "price_min": 9699.9,
-      "price_max": 9699.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
     "2986": {
       "stock_code": "2986",
       "name": "Dubai Sepetli Mdflam Banyo Dolabı, Lavabolu Banyo Alt Dolabı + Aynalı Banyo Üst Dolabı Takımı",
@@ -6435,6 +6411,30 @@
       "price_max": 11024.9,
       "price_spread_pct": 20.8,
       "price_conflict": true
+    },
+    "2987": {
+      "stock_code": "2987",
+      "name": "Dubai Sepetli Mdflam Banyo Dolabı, Lavabolu Banyo Alt Dolabı + Aynalı Banyo Üst Dolabı Takımı",
+      "category": "Banyo Dolabı",
+      "platforms": {
+        "trendyol": {
+          "price": 9699.9,
+          "list_price": 9699.9,
+          "url": "https://www.trendyol.com/roomart/dubai-sepetli-mdflam-banyo-dolabi-lavabolu-banyo-alt-dolabi-aynali-banyo-u-st-dolabi-takimi-p-971265578?merchantId=362387&filterOverPriceListings=false",
+          "on_sale": false,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "trendyol"
+      ],
+      "platform_count": 1,
+      "price_min": 9699.9,
+      "price_max": 9699.9,
+      "price_spread_pct": null,
+      "price_conflict": false
     },
     "2984": {
       "stock_code": "2984",
@@ -34393,7 +34393,7 @@
           "price": 899.9,
           "list_price": 899.9,
           "url": "https://www.trendyol.com/roomart/metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-atlantik-c-am-p-684232600?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
+          "on_sale": true,
           "price_final": true
         },
         "shopify": {
@@ -34438,7 +34438,7 @@
           "price": 959.9,
           "list_price": 959.9,
           "url": "https://www.trendyol.com/roomart/rt4-metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-atlantik-c-am-p-684213881?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
+          "on_sale": true,
           "price_final": true
         },
         "shopify": {
@@ -34478,7 +34478,7 @@
           "price": 599.9,
           "list_price": 599.9,
           "url": "https://www.trendyol.com/roomart/metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-atlantik-c-am-p-684209862?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
+          "on_sale": true,
           "price_final": true
         },
         "shopify": {
@@ -34518,7 +34518,7 @@
           "price": 549.9,
           "list_price": 549.9,
           "url": "https://www.trendyol.com/roomart/metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-atlantik-c-am-p-684199346?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
+          "on_sale": true,
           "price_final": true
         },
         "shopify": {
@@ -36421,13 +36421,13 @@
     },
     "2022": {
       "stock_code": "2022",
-      "name": "Banos Banyo Kulpsuz Tek Kapaklı Mat Beyaz 40 Cm Mini Aynalı Banyo Üst Dolabı",
+      "name": "Kulpsuz Tek Kapaklı Mat Beyaz 40 Cm Mini Aynalı Banyo Üst Dolabı",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 1687.5,
           "list_price": 1799.9,
-          "url": "https://www.trendyol.com/roomart/banos-banyo-kulpsuz-tek-kapakli-mat-beyaz-40-cm-mini-aynali-banyo-u-st-dolabi-p-384840285?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/kulpsuz-tek-kapakli-mat-beyaz-40-cm-mini-aynali-banyo-u-st-dolabi-p-384840285?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -36441,7 +36441,7 @@
         "hb": {
           "price": 1789.9,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/banos-banyo-kulpsuz-tek-kapakli-mat-beyaz-40-cm-mini-aynali-banyo-ust-dolabi-p-HBCV000038B5LT",
+          "url": "https://www.hepsiburada.com/kulpsuz-tek-kapakli-mat-beyaz-40-cm-mini-aynali-banyo-ust-dolabi-p-HBCV000038B5LT",
           "on_sale": true,
           "price_final": true
         },
@@ -39495,13 +39495,13 @@
     },
     "1725": {
       "stock_code": "1725",
-      "name": "Banos Banyo Lavabolu Mat Beyaz Mdf 100cm Banyo Dolap+aynalı Banyo Üst Dolap",
+      "name": "Lavabolu Mat Beyaz Mdf 100cm Banyo Dolap+aynalı Banyo Üst Dolap",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 9694.78,
           "list_price": 10349.9,
-          "url": "https://www.trendyol.com/roomart/banos-banyo-lavabolu-mat-beyaz-mdf-100cm-banyo-dolap-aynali-banyo-u-st-dolap-p-322565252?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/lavabolu-mat-beyaz-mdf-100cm-banyo-dolap-aynali-banyo-u-st-dolap-p-322565252?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -39515,7 +39515,7 @@
         "hb": {
           "price": 9565.51,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/banos-banyo-lavabolu-mat-beyaz-mdf-100cm-banyo-dolap-aynali-banyo-ust-dolap-p-HBCV00002M0PHW",
+          "url": "https://www.hepsiburada.com/lavabolu-mat-beyaz-mdf-100cm-banyo-dolap-aynali-banyo-ust-dolap-p-HBCV00002M0PHW",
           "on_sale": true,
           "price_final": true
         },
@@ -39612,13 +39612,13 @@
     },
     "1724": {
       "stock_code": "1724",
-      "name": "Banos Banyo Tm7.2 Mat Beyaz Mdf 85 Cm Banyo Dolabı + Aynalı Banyo Üst Dolabı",
+      "name": "Tm7.2 Mat Beyaz Mdf 85 Cm Banyo Dolabı + Aynalı Banyo Üst Dolabı",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 9202.99,
           "list_price": 9999.9,
-          "url": "https://www.trendyol.com/roomart/banos-banyo-tm7-2-mat-beyaz-mdf-85-cm-banyo-dolabi-aynali-banyo-u-st-dolabi-p-322557321?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/tm7-2-mat-beyaz-mdf-85-cm-banyo-dolabi-aynali-banyo-u-st-dolabi-p-322557321?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -39632,7 +39632,7 @@
         "hb": {
           "price": 9239.91,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/banos-banyo-tm7-2-mat-beyaz-mdf-85-cm-banyo-dolabi-aynali-banyo-ust-dolabi-p-HBCV00002M0PHU",
+          "url": "https://www.hepsiburada.com/tm7-2-mat-beyaz-mdf-85-cm-banyo-dolabi-aynali-banyo-ust-dolabi-p-HBCV00002M0PHU",
           "on_sale": true,
           "price_final": true
         },
@@ -39668,13 +39668,13 @@
     },
     "1719": {
       "stock_code": "1719",
-      "name": "Banos Banyo Bd2 Ayaksız 2 Kapaklı Mat Beyaz 130 X 35 Cm Banyo Boy Dolabı",
+      "name": "Bd2 Ayaksız 2 Kapaklı Mat Beyaz 130 X 35 Cm Banyo Boy Dolabı",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 3399.9,
           "list_price": 3399.9,
-          "url": "https://www.trendyol.com/roomart/banos-banyo-bd2-ayaksiz-2-kapakli-mat-beyaz-130-x-35-cm-banyo-boy-dolabi-p-322556848?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/bd2-ayaksiz-2-kapakli-mat-beyaz-130-x-35-cm-banyo-boy-dolabi-p-322556848?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -39688,7 +39688,7 @@
         "hb": {
           "price": 3419.9,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/banos-banyo-bd2-ayaksiz-2-kapakli-mat-beyaz-130-x-35-cm-banyo-boy-dolabi-p-HBCV00002M1LLM",
+          "url": "https://www.hepsiburada.com/bd2-ayaksiz-2-kapakli-mat-beyaz-130-x-35-cm-banyo-boy-dolabi-p-HBCV00002M1LLM",
           "on_sale": true,
           "price_final": true
         },
@@ -39954,13 +39954,13 @@
     },
     "1716": {
       "stock_code": "1716",
-      "name": "Banos Banyo Ld7 Ayaksız 2 Kapaklı Lavabolu Mat Beyaz Mdf 100 Cm Banyo Dolabı",
+      "name": "Ld7 Ayaksız 2 Kapaklı Lavabolu Mat Beyaz Mdf 100 Cm Banyo Dolabı",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 7349.9,
           "list_price": 7349.9,
-          "url": "https://www.trendyol.com/roomart/banos-banyo-ld7-ayaksiz-2-kapakli-lavabolu-mat-beyaz-mdf-100-cm-banyo-dolabi-p-322554823?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/ld7-ayaksiz-2-kapakli-lavabolu-mat-beyaz-mdf-100-cm-banyo-dolabi-p-322554823?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -39974,7 +39974,7 @@
         "hb": {
           "price": 6793.51,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/banos-banyo-ld7-ayaksiz-2-kapakli-lavabolu-mat-beyaz-mdf-100-cm-banyo-dolabi-p-HBCV00002M0PHG",
+          "url": "https://www.hepsiburada.com/ld7-ayaksiz-2-kapakli-lavabolu-mat-beyaz-mdf-100-cm-banyo-dolabi-p-HBCV00002M0PHG",
           "on_sale": true,
           "price_final": true
         },
@@ -40015,13 +40015,13 @@
     },
     "1717": {
       "stock_code": "1717",
-      "name": "Banos Banyo Ad7 Kulpsuz Tek Kapaklı Mat Beyaz Mdf 60 Cm Aynalı Banyo Üst Dolabı",
+      "name": "Ad7 Kulpsuz Tek Kapaklı Mat Beyaz Mdf 60 Cm Aynalı Banyo Üst Dolabı",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 2156.25,
           "list_price": 2299.9,
-          "url": "https://www.trendyol.com/roomart/banos-banyo-ad7-kulpsuz-tek-kapakli-mat-beyaz-mdf-60-cm-aynali-banyo-u-st-dolabi-p-322554446?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/ad7-kulpsuz-tek-kapakli-mat-beyaz-mdf-60-cm-aynali-banyo-u-st-dolabi-p-322554446?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -40035,7 +40035,7 @@
         "hb": {
           "price": 2264.9,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/banos-banyo-ad7-kulpsuz-tek-kapakli-mat-beyaz-mdf-60-cm-aynali-banyo-ust-dolabi-p-HBCV00002M0PHI",
+          "url": "https://www.hepsiburada.com/ad7-kulpsuz-tek-kapakli-mat-beyaz-mdf-60-cm-aynali-banyo-ust-dolabi-p-HBCV00002M0PHI",
           "on_sale": true,
           "price_final": true
         },
@@ -40071,13 +40071,13 @@
     },
     "1720": {
       "stock_code": "1720",
-      "name": "Banos Banyo Lavabolu Mat Beyaz Mdf 65cm Banyo Dolabı+Aynalı Banyo Üst Dolap+Banyo Boy Dolap",
+      "name": "Lavabolu Mat Beyaz Mdf 65cm Banyo Dolabı+Aynalı Banyo Üst Dolap+Banyo Boy Dolap",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 11041.83,
           "list_price": 11999.9,
-          "url": "https://www.trendyol.com/roomart/banos-banyo-lavabolu-mat-beyaz-mdf-65cm-banyo-dolabi-aynali-banyo-u-st-dolap-banyo-boy-dolap-p-322553384?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/lavabolu-mat-beyaz-mdf-65cm-banyo-dolabi-aynali-banyo-u-st-dolap-banyo-boy-dolap-p-322553384?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -40091,7 +40091,7 @@
         "hb": {
           "price": 11087.91,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/banos-banyo-lavabolu-mat-beyaz-mdf-65cm-banyo-dolabi-aynali-banyo-ust-dolap-banyo-boy-dolap-p-HBCV00002M0PHM",
+          "url": "https://www.hepsiburada.com/lavabolu-mat-beyaz-mdf-65cm-banyo-dolabi-aynali-banyo-ust-dolap-banyo-boy-dolap-p-HBCV00002M0PHM",
           "on_sale": true,
           "price_final": true
         },
@@ -40127,13 +40127,13 @@
     },
     "1721": {
       "stock_code": "1721",
-      "name": "Banos Banyo Lavabolu Mat Beyaz Mdf 85 Cm Banyo Dolabı+aynalı Banyo Üst Dolap+banyo Boy Dolap",
+      "name": "Lavabolu Mat Beyaz Mdf 85 Cm Banyo Dolabı+aynalı Banyo Üst Dolap+banyo Boy Dolap",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 13399.9,
           "list_price": 13399.9,
-          "url": "https://www.trendyol.com/roomart/banos-banyo-lavabolu-mat-beyaz-mdf-85-cm-banyo-dolabi-aynali-banyo-u-st-dolap-banyo-boy-dolap-p-322550190?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/lavabolu-mat-beyaz-mdf-85-cm-banyo-dolabi-aynali-banyo-u-st-dolap-banyo-boy-dolap-p-322550190?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -40147,7 +40147,7 @@
         "hb": {
           "price": 12381.51,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/banos-banyo-lavabolu-mat-beyaz-mdf-85-cm-banyo-dolabi-aynali-banyo-ust-dolap-banyo-boy-dolap-p-HBCV00002M0PHO",
+          "url": "https://www.hepsiburada.com/lavabolu-mat-beyaz-mdf-85-cm-banyo-dolabi-aynali-banyo-ust-dolap-banyo-boy-dolap-p-HBCV00002M0PHO",
           "on_sale": true,
           "price_final": true
         },
@@ -41031,13 +41031,13 @@
     },
     "1753": {
       "stock_code": "1753",
-      "name": "Ad7 Kulpsuz Tek Kapaklı Ahşap-mat Beyaz Mdf 60 Cm Aynalı Banyo Üst Dolabı Banos1753",
+      "name": "Ad7 Kulpsuz Tek Kapaklı Ahşap-mat Beyaz Mdf 60 Cm Aynalı Banyo Üst Dolabı",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 2156.25,
           "list_price": 2299.9,
-          "url": "https://www.trendyol.com/roomart/ad7-kulpsuz-tek-kapakli-ahs-ap-mat-beyaz-mdf-60-cm-aynali-banyo-u-st-dolabi-banos1753-p-277766460?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/ad7-kulpsuz-tek-kapakli-ahs-ap-mat-beyaz-mdf-60-cm-aynali-banyo-u-st-dolabi-p-277766460?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -41051,7 +41051,7 @@
         "hb": {
           "price": 2264.9,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/ad7-kulpsuz-tek-kapakli-ahsap-mat-beyaz-mdf-60-cm-aynali-banyo-ust-dolabi-banos1753-p-HBCV0000233KJP",
+          "url": "https://www.hepsiburada.com/ad7-kulpsuz-tek-kapakli-ahsap-mat-beyaz-mdf-60-cm-aynali-banyo-ust-dolabi-p-HBCV0000233KJP",
           "on_sale": true,
           "price_final": true
         },
@@ -41143,13 +41143,13 @@
     },
     "1755": {
       "stock_code": "1755",
-      "name": "Roomart Bd2 Ayaksız 2 Kapaklı Ahşap-mat Beyaz 130 X 35 Cm Banyo Boy Dolabı Banos1755",
+      "name": "Bd2 Ayaksız 2 Kapaklı Ahşap-mat Beyaz 130 X 35 Cm Banyo Boy Dolabı",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 3399.9,
           "list_price": 3399.9,
-          "url": "https://www.trendyol.com/roomart/roomart-bd2-ayaksiz-2-kapakli-ahs-ap-mat-beyaz-130-x-35-cm-banyo-boy-dolabi-banos1755-p-277749365?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/bd2-ayaksiz-2-kapakli-ahs-ap-mat-beyaz-130-x-35-cm-banyo-boy-dolabi-p-277749365?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -41163,7 +41163,7 @@
         "hb": {
           "price": 3419.9,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/roomart-bd2-ayaksiz-2-kapakli-ahsap-mat-beyaz-130-x-35-cm-banyo-boy-dolabi-banos1755-p-HBCV000023AFG7",
+          "url": "https://www.hepsiburada.com/bd2-ayaksiz-2-kapakli-ahsap-mat-beyaz-130-x-35-cm-banyo-boy-dolabi-p-HBCV000023AFG7",
           "on_sale": true,
           "price_final": true
         },
@@ -41199,13 +41199,13 @@
     },
     "1754": {
       "stock_code": "1754",
-      "name": "Ad7 Kulpsuz Çift Kapaklı Ahşap-mat Beyaz Mdf 80 Cm Aynalı Banyo Üst Dolabı Banos1754",
+      "name": "Ad7 Kulpsuz Çift Kapaklı Ahşap-mat Beyaz Mdf 80 Cm Aynalı Banyo Üst Dolabı",
       "category": "Banyo Dolabı",
       "platforms": {
         "trendyol": {
           "price": 2999.9,
           "list_price": 2999.9,
-          "url": "https://www.trendyol.com/roomart/ad7-kulpsuz-c-ift-kapakli-ahs-ap-mat-beyaz-mdf-80-cm-aynali-banyo-u-st-dolabi-banos1754-p-277743440?merchantId=362387&filterOverPriceListings=false",
+          "url": "https://www.trendyol.com/roomart/ad7-kulpsuz-c-ift-kapakli-ahs-ap-mat-beyaz-mdf-80-cm-aynali-banyo-u-st-dolabi-p-277743440?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": true
         },
@@ -41219,7 +41219,7 @@
         "hb": {
           "price": 2999.9,
           "list_price": null,
-          "url": "https://www.hepsiburada.com/ad7-kulpsuz-cift-kapakli-ahsap-mat-beyaz-mdf-80-cm-aynali-banyo-ust-dolabi-banos1754-p-HBCV000023AFG4",
+          "url": "https://www.hepsiburada.com/ad7-kulpsuz-cift-kapakli-ahsap-mat-beyaz-mdf-80-cm-aynali-banyo-ust-dolabi-p-HBCV000023AFG4",
           "on_sale": true,
           "price_final": true
         },
@@ -42472,7 +42472,7 @@
           "price": 959.9,
           "list_price": 959.9,
           "url": "https://www.trendyol.com/banos/roomart-rt4-metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-beyaz-p-31882945?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
+          "on_sale": true,
           "price_final": true
         },
         "hb": {
@@ -42488,16 +42488,24 @@
           "url": "https://www.n11.com/urun/banos-rt4-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-18441297",
           "on_sale": true,
           "price_final": true
+        },
+        "koctas": {
+          "price": 959.9,
+          "list_price": 959.9,
+          "url": "https://www.koctas.com.tr/metal-cerceveli-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-rt4/p/1000452572?shop=2262",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
         "hb",
+        "koctas",
         "n11",
         "trendyol"
       ],
-      "platform_count": 3,
+      "platform_count": 4,
       "price_min": 863.91,
       "price_max": 959.9,
       "price_spread_pct": 11.1,
@@ -42592,7 +42600,7 @@
           "price": 899.9,
           "list_price": 899.9,
           "url": "https://www.trendyol.com/banos/rt3-metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-beyaz-p-31882980?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
+          "on_sale": true,
           "price_final": true
         },
         "hb": {
@@ -42608,16 +42616,24 @@
           "url": "https://www.n11.com/urun/banos-rt3-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-5346114",
           "on_sale": true,
           "price_final": true
+        },
+        "koctas": {
+          "price": 899.9,
+          "list_price": 899.9,
+          "url": "https://www.koctas.com.tr/metal-cerceveli-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-rt3/p/1000452811?shop=2262",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
         "hb",
+        "koctas",
         "n11",
         "trendyol"
       ],
-      "platform_count": 3,
+      "platform_count": 4,
       "price_min": 809.91,
       "price_max": 964.9,
       "price_spread_pct": 19.1,
@@ -42712,7 +42728,7 @@
           "price": 549.9,
           "list_price": 549.9,
           "url": "https://www.trendyol.com/banos/roomart-rt2-metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-beyaz-p-31882660?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
+          "on_sale": true,
           "price_final": true
         },
         "hb": {
@@ -42728,16 +42744,24 @@
           "url": "https://www.n11.com/urun/banos-rt2-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-18441270",
           "on_sale": true,
           "price_final": true
+        },
+        "koctas": {
+          "price": 549.9,
+          "list_price": 549.9,
+          "url": "https://www.koctas.com.tr/metal-cerceveli-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-rt2/p/1000452814?shop=2262",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
         "hb",
+        "koctas",
         "n11",
         "trendyol"
       ],
-      "platform_count": 3,
+      "platform_count": 4,
       "price_min": 494.91,
       "price_max": 549.9,
       "price_spread_pct": 11.1,
@@ -50654,7 +50678,7 @@
           "price": 599.9,
           "list_price": 599.9,
           "url": "https://www.trendyol.com/banos/metal-c-erc-eveli-baharatlik-c-ok-amac-li-banyo-ve-mutfak-duvar-rafi-beyaz-p-31882679?merchantId=362387&filterOverPriceListings=false",
-          "on_sale": false,
+          "on_sale": true,
           "price_final": true
         },
         "hb": {
@@ -50670,16 +50694,24 @@
           "url": "https://www.n11.com/urun/banos-rt1-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-18439557",
           "on_sale": true,
           "price_final": true
+        },
+        "koctas": {
+          "price": 599.9,
+          "list_price": 599.9,
+          "url": "https://www.koctas.com.tr/metal-cerceveli-baharatlik-cok-amacli-banyo-ve-mutfak-duvar-rafi-beyaz-rt1/p/1000452573?shop=2262",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
         "hb",
+        "koctas",
         "n11",
         "trendyol"
       ],
-      "platform_count": 3,
+      "platform_count": 4,
       "price_min": 563.11,
       "price_max": 604.9,
       "price_spread_pct": 7.4,

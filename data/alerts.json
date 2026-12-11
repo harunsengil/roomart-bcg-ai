@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T21:13:15.200595+00:00",
+    "last_updated": "2026-12-11T22:18:03.476953+00:00",
     "total_alerts": 9
   },
   "alerts": [
@@ -9,45 +9,45 @@
       "type": "OPPORTUNITY",
       "severity": "HIGH",
       "title": "Çamaşır Makinesi Dolabı — yükselen fırsat",
-      "message": "Banyo Dolabı Çamaşır Ve Kurutma Makinesi Dolabı büyüme momentumu yüksek (100/100).",
-      "product_id": "809462515",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "message": "Çamaşır-kurutma Makinesi Kapaksız Banyo Dolabı Mat Beyaz-atl büyüme momentumu yüksek (82/100).",
+      "product_id": "382165458",
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     },
     {
       "id": "alert-2",
       "type": "OPPORTUNITY",
       "severity": "HIGH",
       "title": "Çamaşır Makinesi Dolabı — yükselen fırsat",
-      "message": "Banyo Dolabı 231,2 x 67 cm Çamaşır Ve Kurutma Makinesi Dolab büyüme momentumu yüksek (82/100).",
-      "product_id": "812302321",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "message": "Çamaşır Ve Kurutma Makinesi Dolabı+üst Dolabı 67x240 Cm büyüme momentumu yüksek (82/100).",
+      "product_id": "553976979",
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     },
     {
       "id": "alert-3",
       "type": "OPPORTUNITY",
       "severity": "HIGH",
       "title": "Çamaşır Makinesi Dolabı — yükselen fırsat",
-      "message": "Çamaşır-kurutma Makinesi Kapaksız Banyo Dolabı Mat Beyaz-atl büyüme momentumu yüksek (82/100).",
-      "product_id": "382165458",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "message": "Çamaşır-kurutma Makinesi Dolabı+ Üst Dolabı, Banyo Dolabı 65 büyüme momentumu yüksek (82/100).",
+      "product_id": "897249562",
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     },
     {
       "id": "alert-4",
       "type": "SUCCESS",
       "severity": "INFO",
-      "title": "Sehpa — lider STAR",
-      "message": "ROOMART Helsinki Orta Sehpa Suntalam 80 cm pay 100, büyüme 80.",
-      "product_id": "866321311",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "title": "Çamaşır Makinesi Dolabı — lider STAR",
+      "message": "ROOMART Çamaşır-Kurutma Makinesi Alt Dolabı Kapaklı Banyo Al pay 100, büyüme 92.",
+      "product_id": "920575303",
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     },
     {
       "id": "alert-5",
       "type": "SUCCESS",
       "severity": "INFO",
-      "title": "Çamaşır Makinesi Dolabı — lider STAR",
-      "message": "ROOMART Çamaşır-Kurutma Makinesi Alt Dolabı Kapaklı Banyo Al pay 100, büyüme 75.",
-      "product_id": "920575303",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "title": "Sehpa — lider STAR",
+      "message": "ROOMART Helsinki Orta Sehpa Suntalam 80 cm pay 100, büyüme 80.",
+      "product_id": "866321311",
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     },
     {
       "id": "alert-6",
@@ -56,34 +56,34 @@
       "title": "Banyo Dolabı — yüksek iade riski",
       "message": "ROOMART '' Lavabolu '' Atlantik - Antrasit Mat Mdf 65 Cm Alt iade/iptal oranı %100. Kalite/lojistik incele.",
       "product_id": "379194536",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     },
     {
       "id": "alert-7",
       "type": "RISK",
       "severity": "HIGH",
-      "title": "Banyo Dolabı — yüksek iade riski",
-      "message": "Lavabolu Mdf 95 Cm Lotus Çekmeceli Banyo Dolabı + Aynalı Üst iade/iptal oranı %50. Kalite/lojistik incele.",
-      "product_id": "816771242",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "title": "Çamaşır Makinesi Dolabı — yüksek iade riski",
+      "message": "Çamaşır-kurutma Makinesi Dolabı + Üst Dolabı 2'li Mat Beyaz iade/iptal oranı %83. Kalite/lojistik incele.",
+      "product_id": "456979325",
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     },
     {
       "id": "alert-8",
       "type": "RISK",
       "severity": "INFO",
-      "title": "Kitaplıklı Çalışma Masası — kârsız hacim uyarısı",
-      "message": "Astro Oyuncu Masası - Oyun Masası - Gaming Masa - Bilgisayar hızlı satıyor ama Net Tahsilat %84 (komisyon+promo marjı eritiyor).",
-      "product_id": "1216595548",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "title": "Diğer — kârsız hacim uyarısı",
+      "message": "Gün Işığı Kumlamalı Dokunmatik Ledli Ayna, Banyo Ayna Üst Do hızlı satıyor ama Net Tahsilat %84 (komisyon+promo marjı eritiyor).",
+      "product_id": "1174373102",
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     },
     {
       "id": "alert-9",
       "type": "RISK",
       "severity": "INFO",
-      "title": "Çamaşır Makinesi Dolabı — kârsız hacim uyarısı",
-      "message": "Çamaşır Sepetli Banyo Dolabı, Çok Amaçlı Çekmeceli Dolap 90  hızlı satıyor ama Net Tahsilat %83 (komisyon+promo marjı eritiyor).",
-      "product_id": "1177620566",
-      "timestamp": "2026-12-10T21:13:15.173398+00:00"
+      "title": "Kitaplıklı Çalışma Masası — kârsız hacim uyarısı",
+      "message": "Astro Oyuncu Masası - Oyun Masası - Gaming Masa - Bilgisayar hızlı satıyor ama Net Tahsilat %84 (komisyon+promo marjı eritiyor).",
+      "product_id": "1216595548",
+      "timestamp": "2026-12-11T22:18:03.454897+00:00"
     }
   ]
 }
