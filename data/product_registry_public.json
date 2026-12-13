@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T20:59:43.392913+00:00",
+    "generated_at": "2026-12-13T20:15:25.857728+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "trendyol",
@@ -10,10 +10,10 @@
       "koctas"
     ],
     "total_products": 1276,
-    "multi_platform_count": 1098,
+    "multi_platform_count": 1106,
     "by_platform_count": {
       "trendyol": 1123,
-      "shopify": 794,
+      "shopify": 802,
       "hb": 1008,
       "n11": 769,
       "koctas": 514
@@ -34,17 +34,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-kurutma-makinesi-dolabi-c-amas-ir-makinesi-dolabi-180-cm-p-1266057879?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "shopify": {
+          "price": 3249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/1019-camasir-ve-kurutma-makinesi-dolabi?variant=53524217987359",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "shopify",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 3249.9,
       "price_max": 3249.9,
-      "price_spread_pct": null,
+      "price_spread_pct": 0.0,
       "price_conflict": false
     },
     "064.06.180.56.00": {
@@ -58,17 +66,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-kurutma-makinesi-dolabi-c-amas-ir-makinesi-dolabi-180-cm-p-1266056703?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "shopify": {
+          "price": 3249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/1019-camasir-ve-kurutma-makinesi-dolabi?variant=53524218085663",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "shopify",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 3249.9,
       "price_max": 3249.9,
-      "price_spread_pct": null,
+      "price_spread_pct": 0.0,
       "price_conflict": false
     },
     "064.06.180.51.00": {
@@ -82,17 +98,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-kurutma-makinesi-dolabi-c-amas-ir-makinesi-dolabi-180-cm-p-1266054331?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "shopify": {
+          "price": 3249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/1019-camasir-ve-kurutma-makinesi-dolabi?variant=53524218052895",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "shopify",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 3249.9,
       "price_max": 3249.9,
-      "price_spread_pct": null,
+      "price_spread_pct": 0.0,
       "price_conflict": false
     },
     "064.06.180.05.00": {
@@ -106,17 +130,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-kurutma-makinesi-dolabi-c-amas-ir-makinesi-dolabi-180-cm-p-1266053503?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "shopify": {
+          "price": 3249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/1019-camasir-ve-kurutma-makinesi-dolabi?variant=53524218020127",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "shopify",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 3249.9,
       "price_max": 3249.9,
-      "price_spread_pct": null,
+      "price_spread_pct": 0.0,
       "price_conflict": false
     },
     "063.23.183.51.00": {
@@ -130,17 +162,25 @@
           "url": "https://www.trendyol.com/roomart/c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-185-cm-p-1265945330?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "shopify": {
+          "price": 6249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-1018?variant=53491286540575",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "shopify",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 6249.9,
       "price_max": 6249.9,
-      "price_spread_pct": null,
+      "price_spread_pct": 0.0,
       "price_conflict": false
     },
     "063.23.183.05.00": {
@@ -154,17 +194,25 @@
           "url": "https://www.trendyol.com/roomart/c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-185-cm-p-1265943118?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "shopify": {
+          "price": 6249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-1018?variant=53491286507807",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "shopify",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 6249.9,
       "price_max": 6249.9,
-      "price_spread_pct": null,
+      "price_spread_pct": 0.0,
       "price_conflict": false
     },
     "063.23.183.56.00": {
@@ -178,17 +226,25 @@
           "url": "https://www.trendyol.com/roomart/c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-185-cm-p-1265942232?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "shopify": {
+          "price": 6249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-1018?variant=53491286573343",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "shopify",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 6249.9,
       "price_max": 6249.9,
-      "price_spread_pct": null,
+      "price_spread_pct": 0.0,
       "price_conflict": false
     },
     "063.23.183.01.00": {
@@ -202,17 +258,25 @@
           "url": "https://www.trendyol.com/roomart/c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-185-cm-p-1265941599?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "shopify": {
+          "price": 6249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-1018?variant=53491286475039",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "shopify",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 6249.9,
       "price_max": 6249.9,
-      "price_spread_pct": null,
+      "price_spread_pct": 0.0,
       "price_conflict": false
     },
     "062.13.120.01.00": {
@@ -11932,7 +11996,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-perla?variant=50704676978975",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -11972,7 +12036,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-perla?variant=50704676946207",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -12004,7 +12068,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-perla?variant=50704676847903",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -12036,7 +12100,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-perla?variant=50704676880671",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -12076,7 +12140,7 @@
           "price": 3094.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kitaplik-mono?variant=50704553410847",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -12108,7 +12172,7 @@
           "price": 3094.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kitaplik-mono?variant=50704553312543",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -12140,7 +12204,7 @@
           "price": 3094.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kitaplik-mono?variant=50704553443615",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -12180,7 +12244,7 @@
           "price": 3094.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kitaplik-mono?variant=50704553279775",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -12220,7 +12284,7 @@
           "price": 3094.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kitaplik-mono?variant=50704553345311",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -12260,7 +12324,7 @@
           "price": 3334.9,
           "list_price": 3534.9,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-flat?variant=50701004046623",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -12305,7 +12369,7 @@
           "price": 3299.0,
           "list_price": 3534.9,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-flat?variant=50701003948319",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -12345,7 +12409,7 @@
           "price": 3334.9,
           "list_price": 3534.9,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-flat?variant=50701003882783",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -12385,7 +12449,7 @@
           "price": 3334.9,
           "list_price": 3534.9,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-flat?variant=50701004013855",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -12417,7 +12481,7 @@
           "price": 3334.9,
           "list_price": 3534.9,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-flat?variant=50701003915551",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -12513,7 +12577,7 @@
           "price": 3839.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-atina?variant=50700989530399",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -13035,7 +13099,7 @@
           "price": 6094.0,
           "list_price": 6399.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-takimi-derin-100cm?variant=50589099688223",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13083,7 +13147,7 @@
           "price": 6094.0,
           "list_price": 6399.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-takimi-derin-100cm?variant=50589099720991",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13291,7 +13355,7 @@
           "price": 3579.0,
           "list_price": 3759.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-derin-100cm?variant=50589075407135",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13339,7 +13403,7 @@
           "price": 3579.0,
           "list_price": 3759.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-derin-100cm?variant=50589075505439",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13387,7 +13451,7 @@
           "price": 3579.0,
           "list_price": 3759.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-derin-100cm?variant=50589075439903",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13435,7 +13499,7 @@
           "price": 2549.0,
           "list_price": 2699.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-ust-dolabi-derin-100cm?variant=50698762748191",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13483,7 +13547,7 @@
           "price": 2549.0,
           "list_price": 2699.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-ust-dolabi-derin-100cm?variant=50698762715423",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13699,7 +13763,7 @@
           "price": 5910.0,
           "list_price": 6399.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-takimi-derin-100cm?variant=50589099655455",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13808,7 +13872,7 @@
           "price": 3579.0,
           "list_price": 3759.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-derin-100cm?variant=50589075472671",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13912,7 +13976,7 @@
           "price": 2549.0,
           "list_price": 2699.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-ust-dolabi-derin-100cm?variant=50698762682655",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -13960,7 +14024,7 @@
           "price": 2549.0,
           "list_price": 2699.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-ust-dolabi-derin-100cm?variant=50698762649887",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -14064,7 +14128,7 @@
           "price": 6094.0,
           "list_price": 6399.9,
           "url": "https://roomartstore.com.tr/products/camasir-makinesi-dolabi-takimi-derin-100cm?variant=50589099622687",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -14716,7 +14780,7 @@
           "price": 4249.9,
           "list_price": 5044.9,
           "url": "https://roomartstore.com.tr/products/mutfak-adasi-lugo?variant=50039410753823",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -14764,7 +14828,7 @@
           "price": 4249.9,
           "list_price": 5044.9,
           "url": "https://roomartstore.com.tr/products/mutfak-adasi-lugo?variant=50039410721055",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -14908,7 +14972,7 @@
           "price": 4759.9,
           "list_price": 5044.9,
           "url": "https://roomartstore.com.tr/products/mutfak-adasi-lugo?variant=50039410786591",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -14956,7 +15020,7 @@
           "price": 4249.9,
           "list_price": 5044.9,
           "url": "https://roomartstore.com.tr/products/mutfak-adasi-lugo?variant=50039410688287",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -15929,7 +15993,7 @@
           "price": 4259.9,
           "list_price": 4514.9,
           "url": "https://roomartstore.com.tr/products/bar-masasi-madrid?variant=49808115990815",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -15977,7 +16041,7 @@
           "price": 3999.9,
           "list_price": 4514.9,
           "url": "https://roomartstore.com.tr/products/bar-masasi-madrid?variant=49808116023583",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16025,7 +16089,7 @@
           "price": 3999.9,
           "list_price": 4514.9,
           "url": "https://roomartstore.com.tr/products/bar-masasi-madrid?variant=49808115958047",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16073,7 +16137,7 @@
           "price": 4259.9,
           "list_price": 4514.9,
           "url": "https://roomartstore.com.tr/products/bar-masasi-madrid?variant=49808116056351",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16121,7 +16185,7 @@
           "price": 2499.9,
           "list_price": 3599.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-luka?variant=49808415260959",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16174,7 +16238,7 @@
           "price": 2499.9,
           "list_price": 3599.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-luka?variant=49808415228191",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16222,7 +16286,7 @@
           "price": 2499.9,
           "list_price": 3599.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-luka?variant=49808415162655",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16270,7 +16334,7 @@
           "price": 2499.9,
           "list_price": 3599.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-luka?variant=49808415195423",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16523,7 +16587,7 @@
           "price": 6249.9,
           "list_price": 7074.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679469343",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16571,7 +16635,7 @@
           "price": 6249.9,
           "list_price": 7074.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679665951",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16624,7 +16688,7 @@
           "price": 6249.9,
           "list_price": 7074.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679567647",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16672,7 +16736,7 @@
           "price": 6249.9,
           "list_price": 7074.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679371039",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16720,7 +16784,7 @@
           "price": 6249.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679534879",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16768,7 +16832,7 @@
           "price": 6249.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679436575",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16816,7 +16880,7 @@
           "price": 6249.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679338271",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16864,7 +16928,7 @@
           "price": 6249.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679633183",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16912,7 +16976,7 @@
           "price": 6249.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679305503",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -16960,7 +17024,7 @@
           "price": 6249.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679502111",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17008,7 +17072,7 @@
           "price": 6249.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679403807",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17056,7 +17120,7 @@
           "price": 6249.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como?variant=49808679600415",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17104,7 +17168,7 @@
           "price": 4049.9,
           "list_price": 4294.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553410847",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17152,7 +17216,7 @@
           "price": 4049.9,
           "list_price": 4294.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553509151",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17200,7 +17264,7 @@
           "price": 4049.9,
           "list_price": 4294.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553705759",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17253,7 +17317,7 @@
           "price": 3749.9,
           "list_price": 4294.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553607455",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17301,7 +17365,7 @@
           "price": 3319.9,
           "list_price": 4299.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553672991",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17349,7 +17413,7 @@
           "price": 3319.9,
           "list_price": 4299.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553476383",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17397,7 +17461,7 @@
           "price": 3319.9,
           "list_price": 4299.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553378079",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17445,7 +17509,7 @@
           "price": 2999.0,
           "list_price": 4299.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553574687",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17493,7 +17557,7 @@
           "price": 3134.9,
           "list_price": 3319.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553443615",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17541,7 +17605,7 @@
           "price": 3134.9,
           "list_price": 3319.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553345311",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17589,7 +17653,7 @@
           "price": 3134.9,
           "list_price": 3319.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553640223",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17637,7 +17701,7 @@
           "price": 3134.9,
           "list_price": 3319.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-dolap-como-125cm?variant=49808553541919",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -17781,7 +17845,7 @@
           "price": 1099.9,
           "list_price": 1449.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-raf-moka?variant=49513249112351",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -18130,7 +18194,7 @@
           "price": 1399.9,
           "list_price": 1769.9,
           "url": "https://roomartstore.com.tr/products/koltuk-yani-sehpa-pera?variant=49684197212447",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18178,7 +18242,7 @@
           "price": 1399.9,
           "list_price": 1769.9,
           "url": "https://roomartstore.com.tr/products/koltuk-yani-sehpa-pera?variant=49684197277983",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18226,7 +18290,7 @@
           "price": 1399.9,
           "list_price": 1769.9,
           "url": "https://roomartstore.com.tr/products/koltuk-yani-sehpa-pera?variant=49684197245215",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18274,7 +18338,7 @@
           "price": 1399.9,
           "list_price": 1769.9,
           "url": "https://roomartstore.com.tr/products/koltuk-yani-sehpa-pera?variant=49684197310751",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18322,7 +18386,7 @@
           "price": 1149.9,
           "list_price": 1219.9,
           "url": "https://roomartstore.com.tr/products/c-sehpa-ronda?variant=49513232564511",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18370,7 +18434,7 @@
           "price": 1149.9,
           "list_price": 1219.9,
           "url": "https://roomartstore.com.tr/products/c-sehpa-ronda?variant=49513232597279",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18418,7 +18482,7 @@
           "price": 1099.9,
           "list_price": 1449.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-raf-moka?variant=49513249046815",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -18458,7 +18522,7 @@
           "price": 1099.9,
           "list_price": 1449.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-raf-moka?variant=49513249079583",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -18498,7 +18562,7 @@
           "price": 1199.9,
           "list_price": 1574.9,
           "url": "https://roomartstore.com.tr/products/koltuk-yani-sehpa-siena?variant=49513223258399",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18546,7 +18610,7 @@
           "price": 1199.9,
           "list_price": 1574.9,
           "url": "https://roomartstore.com.tr/products/koltuk-yani-sehpa-siena?variant=49513223225631",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18594,7 +18658,7 @@
           "price": 1199.9,
           "list_price": 1574.9,
           "url": "https://roomartstore.com.tr/products/koltuk-yani-sehpa-siena?variant=49513223323935",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18647,7 +18711,7 @@
           "price": 1199.9,
           "list_price": 1574.9,
           "url": "https://roomartstore.com.tr/products/koltuk-yani-sehpa-siena?variant=49513223291167",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18695,7 +18759,7 @@
           "price": 2999.9,
           "list_price": 3539.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-venus?variant=49513183805727",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18743,7 +18807,7 @@
           "price": 2999.9,
           "list_price": 3539.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-venus?variant=49513183838495",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18791,7 +18855,7 @@
           "price": 2499.9,
           "list_price": 3049.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-plato?variant=49513147531551",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18839,7 +18903,7 @@
           "price": 2499.9,
           "list_price": 3049.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-plato?variant=49513147498783",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18887,7 +18951,7 @@
           "price": 1099.9,
           "list_price": 1449.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-raf-moka?variant=49513251143967",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -18927,7 +18991,7 @@
           "price": 1959.0,
           "list_price": 2074.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-helsinki-110-cm?variant=49513121022239",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -18975,7 +19039,7 @@
           "price": 1959.0,
           "list_price": 2074.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-helsinki-110-cm?variant=49513121055007",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19135,7 +19199,7 @@
           "price": 2999.9,
           "list_price": 3539.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-venus?variant=49513183871263",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19183,7 +19247,7 @@
           "price": 2999.9,
           "list_price": 3539.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-venus?variant=49513183904031",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19231,7 +19295,7 @@
           "price": 2499.9,
           "list_price": 3049.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-plato?variant=49513147597087",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19279,7 +19343,7 @@
           "price": 2499.9,
           "list_price": 3049.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-plato?variant=49513147564319",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19327,7 +19391,7 @@
           "price": 1369.9,
           "list_price": 1449.9,
           "url": "https://roomartstore.com.tr/products/cok-amacli-raf-moka?variant=49513249145119",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -19372,7 +19436,7 @@
           "price": 1959.0,
           "list_price": 2074.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-helsinki-110-cm?variant=49513121120543",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19420,7 +19484,7 @@
           "price": 1959.0,
           "list_price": 2074.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-helsinki-110-cm?variant=49513121087775",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19564,7 +19628,7 @@
           "price": 1599.9,
           "list_price": 2014.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-falez?variant=49513110470943",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19612,7 +19676,7 @@
           "price": 1599.9,
           "list_price": 2014.9,
           "url": "https://roomartstore.com.tr/products/orta-sehpa-falez?variant=49513110438175",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19889,7 +19953,7 @@
           "price": 2749.9,
           "list_price": 3899.9,
           "url": "https://roomartstore.com.tr/products/askili-boy-aynasi-vestiyer-opal?variant=49491823821087",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19937,7 +20001,7 @@
           "price": 2749.9,
           "list_price": 3899.9,
           "url": "https://roomartstore.com.tr/products/askili-boy-aynasi-vestiyer-opal?variant=49491823853855",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -19985,7 +20049,7 @@
           "price": 1199.9,
           "list_price": 1464.9,
           "url": "https://roomartstore.com.tr/products/c-sehpa-modena?variant=49457787699487",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20033,7 +20097,7 @@
           "price": 1199.9,
           "list_price": 1464.9,
           "url": "https://roomartstore.com.tr/products/c-sehpa-modena?variant=49457787666719",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20081,7 +20145,7 @@
           "price": 1264.9,
           "list_price": 1339.9,
           "url": "https://roomartstore.com.tr/products/tuvalet-kagidi-tutucu-beta?variant=49450107044127",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20129,7 +20193,7 @@
           "price": 999.9,
           "list_price": 1339.9,
           "url": "https://roomartstore.com.tr/products/tuvalet-kagidi-tutucu-beta?variant=49450107011359",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20177,7 +20241,7 @@
           "price": 1264.9,
           "list_price": 1339.9,
           "url": "https://roomartstore.com.tr/products/tuvalet-kagidi-tutucu-beta?variant=49450107142431",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20230,7 +20294,7 @@
           "price": 999.9,
           "list_price": 1339.9,
           "url": "https://roomartstore.com.tr/products/tuvalet-kagidi-tutucu-beta?variant=49450107076895",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20278,7 +20342,7 @@
           "price": 999.9,
           "list_price": 1339.9,
           "url": "https://roomartstore.com.tr/products/tuvalet-kagidi-tutucu-beta?variant=49450107109663",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20326,7 +20390,7 @@
           "price": 3599.0,
           "list_price": 3899.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-hera?variant=48877283049759",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -20366,7 +20430,7 @@
           "price": 3599.0,
           "list_price": 3899.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-hera?variant=48877283082527",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -20406,7 +20470,7 @@
           "price": 1799.0,
           "list_price": 1949.9,
           "url": "https://roomartstore.com.tr/products/ceko-calisma-masasi?variant=48877251854623",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20454,7 +20518,7 @@
           "price": 1799.0,
           "list_price": 1949.9,
           "url": "https://roomartstore.com.tr/products/ceko-calisma-masasi?variant=48877251821855",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20502,7 +20566,7 @@
           "price": 3599.0,
           "list_price": 3899.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-hera?variant=48877283148063",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -20547,7 +20611,7 @@
           "price": 3499.0,
           "list_price": 3899.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-hera?variant=48877283115295",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -20587,7 +20651,7 @@
           "price": 2299.0,
           "list_price": 2439.9,
           "url": "https://roomartstore.com.tr/products/calisma-masasi-mina?variant=48877292716319",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -20627,7 +20691,7 @@
           "price": 2299.0,
           "list_price": 2439.9,
           "url": "https://roomartstore.com.tr/products/calisma-masasi-mina?variant=48877292749087",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -20728,7 +20792,7 @@
           "price": 2899.0,
           "list_price": 3139.9,
           "url": "https://roomartstore.com.tr/products/calisma-masasi-rosa?variant=48877320503583",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -20776,7 +20840,7 @@
           "price": 2899.0,
           "list_price": 3139.9,
           "url": "https://roomartstore.com.tr/products/calisma-masasi-rosa?variant=48877320470815",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -21053,7 +21117,7 @@
           "price": 3239.0,
           "list_price": 3499.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-laura?variant=48877288489247",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -21101,7 +21165,7 @@
           "price": 3239.0,
           "list_price": 3499.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-laura?variant=48877288456479",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -21149,7 +21213,7 @@
           "price": 4049.0,
           "list_price": 4249.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-daisy?variant=48877271384351",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -21197,7 +21261,7 @@
           "price": 4049.0,
           "list_price": 4249.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-daisy?variant=48877271351583",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -28526,7 +28590,7 @@
           "price": 5279.0,
           "list_price": 5544.9,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi-3lu-set?variant=47951546351903",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -28574,7 +28638,7 @@
           "price": 5279.0,
           "list_price": 5544.9,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi-3lu-set?variant=47951546319135",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -28622,7 +28686,7 @@
           "price": 1139.0,
           "list_price": 1194.9,
           "url": "https://roomartstore.com.tr/products/punto-kisa-boy-dolabi?variant=50039655596319",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -28675,7 +28739,7 @@
           "price": 4144.0,
           "list_price": 4349.9,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi-2li-set?variant=47951531278623",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -28723,7 +28787,7 @@
           "price": 4144.0,
           "list_price": 4349.9,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi-2li-set?variant=47951531311391",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29277,7 +29341,7 @@
           "price": 14699.0,
           "list_price": 15434.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-banyo-dolabi-4lu-set?variant=47950927364383",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29605,7 +29669,7 @@
           "price": 17999.0,
           "list_price": 18999.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-banyo-dolabi-4lu-set?variant=47950927298847",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29653,7 +29717,7 @@
           "price": 15714.0,
           "list_price": 16499.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-banyo-dolabi-3lu-set?variant=47950833385759",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29701,7 +29765,7 @@
           "price": 11999.0,
           "list_price": 12799.9,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-2li-set-aria?variant=47950696218911",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29754,7 +29818,7 @@
           "price": 16669.0,
           "list_price": 17499.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-banyo-dolabi-4lu-set?variant=47950927331615",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29802,7 +29866,7 @@
           "price": 14284.0,
           "list_price": 14999.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-banyo-dolabi-3lu-set?variant=47950833418527",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29850,7 +29914,7 @@
           "price": 10689.0,
           "list_price": 11224.9,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-2li-set-aria?variant=47950696251679",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29898,7 +29962,7 @@
           "price": 8799.0,
           "list_price": 9249.9,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-2li-set-aria?variant=47950696284447",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -29946,7 +30010,7 @@
           "price": 12379.0,
           "list_price": 12999.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-banyo-dolabi-3lu-set?variant=47950833451295",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -30345,7 +30409,7 @@
           "price": 9524.0,
           "list_price": 9999.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-cekmeceli-banyo-alt-dolabi?variant=47951488844063",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -30393,7 +30457,7 @@
           "price": 8074.0,
           "list_price": 8559.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-cekmeceli-banyo-alt-dolabi?variant=47951488876831",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -30441,7 +30505,7 @@
           "price": 6599.0,
           "list_price": 6999.9,
           "url": "https://roomartstore.com.tr/products/aria-lavabolu-cekmeceli-banyo-alt-dolabi?variant=47951488909599",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -30662,7 +30726,7 @@
           "price": 4759.0,
           "list_price": 4999.9,
           "url": "https://roomartstore.com.tr/products/leo-lavabolu-banyo-dolabi-2li-set?variant=47767481647391",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -30710,7 +30774,7 @@
           "price": 6349.0,
           "list_price": 6669.9,
           "url": "https://roomartstore.com.tr/products/leo-lavabolu-banyo-dolabi-3lu-takim?variant=47767123099935",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -30931,7 +30995,7 @@
           "price": 3279.0,
           "list_price": 3439.9,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=47767751065887",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -30979,7 +31043,7 @@
           "price": 3279.0,
           "list_price": 3439.9,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=47767751033119",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -31605,7 +31669,7 @@
           "price": 2999.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/rota-cekmeceli̇-cok-amacli-dolap?variant=45627706179871",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -31653,7 +31717,7 @@
           "price": 2999.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/rota-cekmeceli̇-cok-amacli-dolap?variant=45627706081567",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -31701,7 +31765,7 @@
           "price": 2999.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/rota-cekmeceli̇-cok-amacli-dolap?variant=45627706114335",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -31749,7 +31813,7 @@
           "price": 2299.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/rota-cok-amacli-rafli-mutfak-dolabi?variant=45627610759455",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -31781,7 +31845,7 @@
           "price": 2299.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/rota-cok-amacli-rafli-mutfak-dolabi?variant=45627610661151",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -31813,7 +31877,7 @@
           "price": 1159.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-60-cm-cok-amacli-dolap?variant=45627488239903",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -31845,7 +31909,7 @@
           "price": 2299.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/rota-cok-amacli-rafli-mutfak-dolabi?variant=45627610693919",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -31877,7 +31941,7 @@
           "price": 2299.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/rota-cok-amacli-rafli-mutfak-dolabi?variant=45627610726687",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -31909,7 +31973,7 @@
           "price": 1159.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-60-cm-cok-amacli-dolap?variant=45627488272671",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -31941,7 +32005,7 @@
           "price": 1159.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-60-cm-cok-amacli-dolap?variant=45627488207135",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -31973,7 +32037,7 @@
           "price": 1159.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-60-cm-cok-amacli-dolap?variant=45627488305439",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -32005,7 +32069,7 @@
           "price": 3749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-90cm-cok-amacli-dolap?variant=45627334394143",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -32037,7 +32101,7 @@
           "price": 3749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-90cm-cok-amacli-dolap?variant=45627334426911",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -32069,7 +32133,7 @@
           "price": 3749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-90cm-cok-amacli-dolap?variant=45627334459679",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -32101,7 +32165,7 @@
           "price": 3749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-90cm-cok-amacli-dolap?variant=45627334361375",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -32732,7 +32796,7 @@
           "price": 1959.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/retra-cok-amacli-dolap?variant=44427482628383",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -32780,7 +32844,7 @@
           "price": 1959.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/retra-cok-amacli-dolap?variant=44427482595615",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -32828,7 +32892,7 @@
           "price": 4999.0,
           "list_price": 5264.9,
           "url": "https://roomartstore.com.tr/products/retra-4-kapakli-cok-amacli-dolap?variant=44427693621535",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -32876,7 +32940,7 @@
           "price": 4999.0,
           "list_price": 5264.9,
           "url": "https://roomartstore.com.tr/products/retra-4-kapakli-cok-amacli-dolap?variant=44427693588767",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -33635,7 +33699,7 @@
           "price": 1959.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/retra-cok-amacli-dolap?variant=44427482562847",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -33683,7 +33747,7 @@
           "price": 4999.0,
           "list_price": 5264.9,
           "url": "https://roomartstore.com.tr/products/retra-4-kapakli-cok-amacli-dolap?variant=44427693555999",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -33896,7 +33960,7 @@
           "price": 1999.0,
           "list_price": 2179.9,
           "url": "https://roomartstore.com.tr/products/mk1-camasir-makinesi-dolabi?variant=50042301579551",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -33944,7 +34008,7 @@
           "price": 5049.0,
           "list_price": 5354.9,
           "url": "https://roomartstore.com.tr/products/cd7-camasir-makinesi-dolabi?variant=44285230776607",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -34948,7 +35012,7 @@
           "price": 1669.0,
           "list_price": 1749.9,
           "url": "https://roomartstore.com.tr/products/rino-sehpa?variant=50042286965023",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -42066,7 +42130,7 @@
           "price": 2150.0,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/cc2-kose-kitaplik?variant=50042289291551",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -50862,7 +50926,7 @@
           "price": 2899.0,
           "list_price": 3139.9,
           "url": "https://roomartstore.com.tr/products/calisma-masasi-rosa?variant=48877320405279",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -50902,7 +50966,7 @@
           "price": 2899.0,
           "list_price": 3139.9,
           "url": "https://roomartstore.com.tr/products/calisma-masasi-rosa?variant=48877320438047",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -50942,7 +51006,7 @@
           "price": 2999.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/rota-cekmeceli̇-cok-amacli-dolap?variant=45627706147103",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "hb": {
@@ -50974,7 +51038,7 @@
           "price": 2199.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-90-cm-cok-amacli-mutfak-kiler-dolap?variant=45703100760351",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -50998,7 +51062,7 @@
           "price": 2199.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-90-cm-cok-amacli-mutfak-kiler-dolap?variant=45703100858655",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51022,7 +51086,7 @@
           "price": 2199.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-90-cm-cok-amacli-mutfak-kiler-dolap?variant=45703100793119",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51046,7 +51110,7 @@
           "price": 2199.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/peta-90-cm-cok-amacli-mutfak-kiler-dolap?variant=45703100825887",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51547,7 +51611,7 @@
           "price": 3094.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kitaplik-mono?variant=50704553378079",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51571,7 +51635,7 @@
           "price": 4049.0,
           "list_price": 4249.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-daisy?variant=48877271286047",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -51603,7 +51667,7 @@
           "price": 4049.0,
           "list_price": 4249.9,
           "url": "https://roomartstore.com.tr/products/kitaplikli-calisma-masasi-daisy?variant=48877271318815",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         },
         "n11": {
@@ -51635,7 +51699,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-perla?variant=50704676815135",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51659,7 +51723,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/kose-kitaplik-perla?variant=50704676913439",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51784,7 +51848,7 @@
           "price": 2534.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=48896189006111",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51808,7 +51872,7 @@
           "price": 2534.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=48896189038879",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51832,7 +51896,7 @@
           "price": 2534.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=48896189071647",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51856,7 +51920,7 @@
           "price": 2534.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=48896189104415",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51880,7 +51944,7 @@
           "price": 2534.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=48896189137183",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51904,7 +51968,7 @@
           "price": 2534.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=48896189169951",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51928,7 +51992,7 @@
           "price": 2534.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=48896189202719",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51952,7 +52016,7 @@
           "price": 2534.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/punto-lavabolu-banyo-dolabi?variant=48896189235487",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -51976,7 +52040,7 @@
           "price": 4759.0,
           "list_price": 4999.9,
           "url": "https://roomartstore.com.tr/products/leo-lavabolu-banyo-dolabi-2li-set?variant=48896012550431",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52000,7 +52064,7 @@
           "price": 4759.0,
           "list_price": 4999.9,
           "url": "https://roomartstore.com.tr/products/leo-lavabolu-banyo-dolabi-2li-set?variant=48896012615967",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52024,7 +52088,7 @@
           "price": 4759.0,
           "list_price": 4999.9,
           "url": "https://roomartstore.com.tr/products/leo-lavabolu-banyo-dolabi-2li-set?variant=48896012681503",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52048,7 +52112,7 @@
           "price": 4759.0,
           "list_price": 4999.9,
           "url": "https://roomartstore.com.tr/products/leo-lavabolu-banyo-dolabi-2li-set?variant=48896012747039",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52160,7 +52224,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011515679",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52184,7 +52248,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011548447",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52208,7 +52272,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011581215",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52232,7 +52296,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011613983",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52256,7 +52320,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011646751",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52280,7 +52344,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011712287",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52304,7 +52368,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011745055",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52328,7 +52392,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011777823",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52352,7 +52416,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011810591",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52376,7 +52440,7 @@
           "price": 4749.9,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-3lu-set-punto?variant=48897011843359",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52400,7 +52464,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683442463",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52424,7 +52488,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683475231",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52448,7 +52512,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683507999",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52472,7 +52536,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683540767",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52496,7 +52560,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683573535",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52520,7 +52584,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683606303",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52544,7 +52608,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683639071",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52568,7 +52632,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683671839",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52592,7 +52656,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683704607",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
@@ -52616,7 +52680,7 @@
           "price": 3365.05,
           "list_price": null,
           "url": "https://roomartstore.com.tr/products/lavabolu-banyo-dolabi-takimi-2li-set-punto?variant=48896683737375",
-          "on_sale": true,
+          "on_sale": false,
           "price_final": false
         }
       },
