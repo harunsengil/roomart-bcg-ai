@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T11:01:35.549985+00:00",
+    "generated_at": "2026-12-21T13:25:49.142234+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "shopify",
       "hb",
       "n11"
     ],
-    "total_products": 1216,
+    "total_products": 1248,
     "multi_platform_count": 771,
     "by_platform_count": {
-      "shopify": 776,
+      "shopify": 808,
       "hb": 1008,
       "n11": 769
     },
@@ -6518,198 +6518,6 @@
       "price_max": 4055.22,
       "price_spread_pct": 35.2,
       "price_conflict": true
-    },
-    "063.23.183.01.00": {
-      "stock_code": "063.23.183.01.00",
-      "name": "Roomart 1018 - Çamaşır Makinesi Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "shopify": {
-          "price": 6249.9,
-          "list_price": null,
-          "url": "https://roomartstore.com.tr/products/1018-camasir-makinesi-dolabi?variant=53491286475039",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "shopify"
-      ],
-      "platform_count": 1,
-      "price_min": 6249.9,
-      "price_max": 6249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "063.23.183.05.00": {
-      "stock_code": "063.23.183.05.00",
-      "name": "Roomart 1018 - Çamaşır Makinesi Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "shopify": {
-          "price": 6249.9,
-          "list_price": null,
-          "url": "https://roomartstore.com.tr/products/1018-camasir-makinesi-dolabi?variant=53491286507807",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "shopify"
-      ],
-      "platform_count": 1,
-      "price_min": 6249.9,
-      "price_max": 6249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "063.23.183.51.00": {
-      "stock_code": "063.23.183.51.00",
-      "name": "Roomart 1018 - Çamaşır Makinesi Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "shopify": {
-          "price": 6249.9,
-          "list_price": null,
-          "url": "https://roomartstore.com.tr/products/1018-camasir-makinesi-dolabi?variant=53491286540575",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "shopify"
-      ],
-      "platform_count": 1,
-      "price_min": 6249.9,
-      "price_max": 6249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "063.23.183.56.00": {
-      "stock_code": "063.23.183.56.00",
-      "name": "Roomart 1018 - Çamaşır Makinesi Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "shopify": {
-          "price": 6249.9,
-          "list_price": null,
-          "url": "https://roomartstore.com.tr/products/1018-camasir-makinesi-dolabi?variant=53491286573343",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "shopify"
-      ],
-      "platform_count": 1,
-      "price_min": 6249.9,
-      "price_max": 6249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "064.06.180.01.61": {
-      "stock_code": "064.06.180.01.61",
-      "name": "Roomart 1019 - Çamaşır ve Kurutma Makinesi Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "shopify": {
-          "price": 3249.9,
-          "list_price": null,
-          "url": "https://roomartstore.com.tr/products/1019-camasir-ve-kurutma-makinesi-dolabi?variant=53524217987359",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "shopify"
-      ],
-      "platform_count": 1,
-      "price_min": 3249.9,
-      "price_max": 3249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "064.06.180.05.00": {
-      "stock_code": "064.06.180.05.00",
-      "name": "Roomart 1019 - Çamaşır ve Kurutma Makinesi Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "shopify": {
-          "price": 3249.9,
-          "list_price": null,
-          "url": "https://roomartstore.com.tr/products/1019-camasir-ve-kurutma-makinesi-dolabi?variant=53524218020127",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "shopify"
-      ],
-      "platform_count": 1,
-      "price_min": 3249.9,
-      "price_max": 3249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "064.06.180.51.00": {
-      "stock_code": "064.06.180.51.00",
-      "name": "Roomart 1019 - Çamaşır ve Kurutma Makinesi Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "shopify": {
-          "price": 3249.9,
-          "list_price": null,
-          "url": "https://roomartstore.com.tr/products/1019-camasir-ve-kurutma-makinesi-dolabi?variant=53524218052895",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "shopify"
-      ],
-      "platform_count": 1,
-      "price_min": 3249.9,
-      "price_max": 3249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "064.06.180.56.00": {
-      "stock_code": "064.06.180.56.00",
-      "name": "Roomart 1019 - Çamaşır ve Kurutma Makinesi Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "shopify": {
-          "price": 3249.9,
-          "list_price": null,
-          "url": "https://roomartstore.com.tr/products/1019-camasir-ve-kurutma-makinesi-dolabi?variant=53524218085663",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "shopify"
-      ],
-      "platform_count": 1,
-      "price_min": 3249.9,
-      "price_max": 3249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
     },
     "2673": {
       "stock_code": "2673",
@@ -24502,6 +24310,198 @@
       "price_spread_pct": 15.2,
       "price_conflict": true
     },
+    "064.06.180.01.61": {
+      "stock_code": "064.06.180.01.61",
+      "name": "Roomart Neva - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 3249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/neva-camasir-ve-kurutma-makinesi-dolabi?variant=53524217987359",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.06.180.05.00": {
+      "stock_code": "064.06.180.05.00",
+      "name": "Roomart Neva - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 3249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/neva-camasir-ve-kurutma-makinesi-dolabi?variant=53524218020127",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.06.180.51.00": {
+      "stock_code": "064.06.180.51.00",
+      "name": "Roomart Neva - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 3249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/neva-camasir-ve-kurutma-makinesi-dolabi?variant=53524218052895",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.06.180.56.00": {
+      "stock_code": "064.06.180.56.00",
+      "name": "Roomart Neva - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 3249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/neva-camasir-ve-kurutma-makinesi-dolabi?variant=53524218085663",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.02.130.01.00": {
+      "stock_code": "064.02.130.01.00",
+      "name": "Roomart Neva - Çamaşır ve Kurutma Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 6449.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/neva-camasir-ve-kurutma-makinesi-dolabi-2li-takim?variant=53593074237727",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 6449.9,
+      "price_max": 6449.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.02.130.05.00": {
+      "stock_code": "064.02.130.05.00",
+      "name": "Roomart Neva - Çamaşır ve Kurutma Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 6449.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/neva-camasir-ve-kurutma-makinesi-dolabi-2li-takim?variant=53593074270495",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 6449.9,
+      "price_max": 6449.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.02.130.51.00": {
+      "stock_code": "064.02.130.51.00",
+      "name": "Roomart Neva - Çamaşır ve Kurutma Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 6449.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/neva-camasir-ve-kurutma-makinesi-dolabi-2li-takim?variant=53593074303263",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 6449.9,
+      "price_max": 6449.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "064.02.130.56.00": {
+      "stock_code": "064.02.130.56.00",
+      "name": "Roomart Neva - Çamaşır ve Kurutma Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 6449.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/neva-camasir-ve-kurutma-makinesi-dolabi-2li-takim?variant=53593074336031",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 6449.9,
+      "price_max": 6449.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
     "2906": {
       "stock_code": "2906",
       "name": "Roomart Nora - Kitaplıklı Çalışma Masası",
@@ -28534,6 +28534,774 @@
       "price_max": 6499.9,
       "price_spread_pct": 15.0,
       "price_conflict": true
+    },
+    "063.23.183.01.00": {
+      "stock_code": "063.23.183.01.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 6249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi?variant=53491286475039",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 6249.9,
+      "price_max": 6249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.23.183.05.00": {
+      "stock_code": "063.23.183.05.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 6249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi?variant=53491286507807",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 6249.9,
+      "price_max": 6249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.23.183.51.00": {
+      "stock_code": "063.23.183.51.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 6249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi?variant=53491286540575",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 6249.9,
+      "price_max": 6249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.23.183.56.00": {
+      "stock_code": "063.23.183.56.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 6249.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi?variant=53491286573343",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 6249.9,
+      "price_max": 6249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.230.01.00": {
+      "stock_code": "063.02.230.01.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 9399.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi?variant=53595270906143",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 9399.9,
+      "price_max": 9399.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.230.05.00": {
+      "stock_code": "063.02.230.05.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 9399.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi?variant=53595270938911",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 9399.9,
+      "price_max": 9399.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.230.51.00": {
+      "stock_code": "063.02.230.51.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 9399.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi?variant=53595270971679",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 9399.9,
+      "price_max": 9399.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.230.56.00": {
+      "stock_code": "063.02.230.56.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 9399.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi?variant=53595271004447",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 9399.9,
+      "price_max": 9399.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.115.01.00": {
+      "stock_code": "063.02.115.01.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-2li-takim?variant=53593068208415",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12499.9,
+      "price_max": 12499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.115.05.00": {
+      "stock_code": "063.02.115.05.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-2li-takim?variant=53593068241183",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12499.9,
+      "price_max": 12499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.115.51.00": {
+      "stock_code": "063.02.115.51.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-2li-takim?variant=53593068273951",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12499.9,
+      "price_max": 12499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.115.56.00": {
+      "stock_code": "063.02.115.56.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-2li-takim?variant=53593068306719",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12499.9,
+      "price_max": 12499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.130.01.00": {
+      "stock_code": "063.02.130.01.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12999.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-2li-takim?variant=53593068339487",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12999.9,
+      "price_max": 12999.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.130.05.00": {
+      "stock_code": "063.02.130.05.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12999.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-2li-takim?variant=53593068372255",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12999.9,
+      "price_max": 12999.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.130.51.00": {
+      "stock_code": "063.02.130.51.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12999.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-2li-takim?variant=53593068405023",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12999.9,
+      "price_max": 12999.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.130.56.00": {
+      "stock_code": "063.02.130.56.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 2'li Takım",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12999.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-2li-takim?variant=53593068437791",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12999.9,
+      "price_max": 12999.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.115.01.00": {
+      "stock_code": "063.22.115.01.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 4'lü Set",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 17999.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-4lu-set?variant=53593071190303",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 17999.9,
+      "price_max": 17999.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.115.05.00": {
+      "stock_code": "063.22.115.05.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 4'lü Set",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 17999.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-4lu-set?variant=53593071223071",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 17999.9,
+      "price_max": 17999.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.115.51.00": {
+      "stock_code": "063.22.115.51.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 4'lü Set",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 17999.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-4lu-set?variant=53593071255839",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 17999.9,
+      "price_max": 17999.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.115.56.00": {
+      "stock_code": "063.22.115.56.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 4'lü Set",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 17999.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-4lu-set?variant=53593071288607",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 17999.9,
+      "price_max": 17999.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.130.01.00": {
+      "stock_code": "063.22.130.01.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 4'lü Set",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 18499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-4lu-set?variant=53593071321375",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 18499.9,
+      "price_max": 18499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.130.05.00": {
+      "stock_code": "063.22.130.05.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 4'lü Set",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 18499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-4lu-set?variant=53593071354143",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 18499.9,
+      "price_max": 18499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.130.51.00": {
+      "stock_code": "063.22.130.51.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 4'lü Set",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 18499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-4lu-set?variant=53593071386911",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 18499.9,
+      "price_max": 18499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.130.56.00": {
+      "stock_code": "063.22.130.56.00",
+      "name": "Roomart Vera - Çamaşır Makinesi Dolabı 4'lü Set",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 18499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-makinesi-dolabi-4lu-set?variant=53593071419679",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 18499.9,
+      "price_max": 18499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.140.01.00": {
+      "stock_code": "063.02.140.01.00",
+      "name": "Roomart Vera - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12399.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-ve-kurutma-makinesi-dolabi?variant=53595526234399",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12399.9,
+      "price_max": 12399.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.140.05.00": {
+      "stock_code": "063.02.140.05.00",
+      "name": "Roomart Vera - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12399.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-ve-kurutma-makinesi-dolabi?variant=53595526267167",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12399.9,
+      "price_max": 12399.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.140.51.00": {
+      "stock_code": "063.02.140.51.00",
+      "name": "Roomart Vera - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12399.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-ve-kurutma-makinesi-dolabi?variant=53595526299935",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12399.9,
+      "price_max": 12399.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.02.140.56.00": {
+      "stock_code": "063.02.140.56.00",
+      "name": "Roomart Vera - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 12399.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-ve-kurutma-makinesi-dolabi?variant=53595526332703",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 12399.9,
+      "price_max": 12399.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.140.01.00": {
+      "stock_code": "063.22.140.01.00",
+      "name": "Roomart Vera - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 18499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-ve-kurutma-makinesi-dolabi?variant=53595526365471",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 18499.9,
+      "price_max": 18499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.140.05.00": {
+      "stock_code": "063.22.140.05.00",
+      "name": "Roomart Vera - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 18499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-ve-kurutma-makinesi-dolabi?variant=53595526398239",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 18499.9,
+      "price_max": 18499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.140.51.00": {
+      "stock_code": "063.22.140.51.00",
+      "name": "Roomart Vera - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 18499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-ve-kurutma-makinesi-dolabi?variant=53595526431007",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 18499.9,
+      "price_max": 18499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "063.22.140.56.00": {
+      "stock_code": "063.22.140.56.00",
+      "name": "Roomart Vera - Çamaşır ve Kurutma Makinesi Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "shopify": {
+          "price": 18499.9,
+          "list_price": null,
+          "url": "https://roomartstore.com.tr/products/vera-camasir-ve-kurutma-makinesi-dolabi?variant=53595526463775",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "shopify"
+      ],
+      "platform_count": 1,
+      "price_min": 18499.9,
+      "price_max": 18499.9,
+      "price_spread_pct": null,
+      "price_conflict": false
     },
     "1965": {
       "stock_code": "1965",
