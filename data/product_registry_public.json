@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T12:35:24.560244+00:00",
+    "generated_at": "2026-12-24T12:43:58.915671+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "shopify",
@@ -11,7 +11,7 @@
     "multi_platform_count": 771,
     "by_platform_count": {
       "shopify": 823,
-      "hb": 1008,
+      "hb": 1022,
       "n11": 769
     },
     "price_conflict_count": 631,
@@ -13416,6 +13416,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 2999.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-gusto-aynali-banyo-dolabi-p-HBCV0000VJMXL3",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 2599.05,
           "list_price": 3199.9,
@@ -13427,10 +13434,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 2599.05,
       "price_max": 2999.9,
       "price_spread_pct": 15.4,
@@ -13448,6 +13456,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 3919.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-gusto-aynali-banyo-dolabi-p-HBCV0000VJOWO8",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 3410.03,
           "list_price": 4194.9,
@@ -13459,10 +13474,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 3410.03,
       "price_max": 3919.9,
       "price_spread_pct": 15.0,
@@ -13480,6 +13496,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 4339.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-gusto-aynali-banyo-dolabi-p-HBCV0000VJPRAW",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 3773.74,
           "list_price": 4644.9,
@@ -13491,10 +13514,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 3773.74,
       "price_max": 4339.9,
       "price_spread_pct": 15.0,
@@ -13512,6 +13536,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 2999.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-gusto-aynali-banyo-dolabi-p-HBCV0000VJMW1X",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 2599.05,
           "list_price": 3199.9,
@@ -13523,10 +13554,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 2599.05,
       "price_max": 2999.9,
       "price_spread_pct": 15.4,
@@ -13544,6 +13576,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 3919.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-gusto-aynali-banyo-dolabi-p-HBCV0000VJOW4R",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 3410.03,
           "list_price": 4194.9,
@@ -13555,10 +13594,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 3410.03,
       "price_max": 3919.9,
       "price_spread_pct": 15.0,
@@ -13573,6 +13613,13 @@
           "price": 4339.9,
           "list_price": 4559.9,
           "url": "https://roomartstore.com.tr/products/gusto-aynali-banyo-dolabi?variant=48618570154271",
+          "on_sale": true,
+          "price_final": false
+        },
+        "hb": {
+          "price": 4339.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-gusto-aynali-banyo-dolabi-p-HBCV0000VJPL0L",
           "on_sale": true,
           "price_final": false
         },
@@ -13592,10 +13639,11 @@
       },
       "total_reviews": 7,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 4180.41,
       "price_max": 4339.9,
       "price_spread_pct": 3.8,
@@ -13613,6 +13661,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 1899.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-gusto-banyo-havlu-dolabi-p-HBCV0000VJR1L9",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 1826.91,
           "list_price": 2029.9,
@@ -13624,10 +13679,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 1826.91,
       "price_max": 1899.9,
       "price_spread_pct": 4.0,
@@ -13685,6 +13741,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 1899.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-gusto-banyo-havlu-dolabi-p-HBCV0000VJQP91",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 1826.91,
           "list_price": 2029.9,
@@ -13696,10 +13759,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 1826.91,
       "price_max": 1899.9,
       "price_spread_pct": 4.0,
@@ -21013,6 +21077,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 8599.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-lotus-lavabolu-banyo-dolabi-p-HBCV0000VJRGVW",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 8279.91,
           "list_price": 9559.9,
@@ -21024,10 +21095,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 8279.91,
       "price_max": 8599.9,
       "price_spread_pct": 3.9,
@@ -21165,6 +21237,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 8599.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-lotus-lavabolu-banyo-dolabi-p-HBCV0000VJRLIS",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 8279.91,
           "list_price": 9559.9,
@@ -21176,10 +21255,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 8279.91,
       "price_max": 8599.9,
       "price_spread_pct": 3.9,
@@ -21322,6 +21402,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 8599.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-lotus-lavabolu-banyo-dolabi-p-HBCV0000VJRSL5",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 8279.91,
           "list_price": 9559.9,
@@ -21333,10 +21420,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 8279.91,
       "price_max": 8599.9,
       "price_spread_pct": 3.9,
@@ -21474,6 +21562,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 11659.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-lotus-lavabolu-banyo-dolabi-2-li-takim-p-HBCV0000VJSLW5",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 11231.91,
           "list_price": 12799.9,
@@ -21485,10 +21580,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 11231.91,
       "price_max": 11659.9,
       "price_spread_pct": 3.8,
@@ -21626,6 +21722,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 11659.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-lotus-lavabolu-banyo-dolabi-2-li-takim-p-HBCV0000VJSJSX",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 10123.92,
           "list_price": 12799.9,
@@ -21637,10 +21740,11 @@
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 10123.92,
       "price_max": 11659.9,
       "price_spread_pct": 15.2,
@@ -21783,6 +21887,13 @@
           "on_sale": true,
           "price_final": false
         },
+        "hb": {
+          "price": 11659.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/roomart-lotus-lavabolu-banyo-dolabi-2-li-takim-p-HBCV0000VJSIMP",
+          "on_sale": true,
+          "price_final": false
+        },
         "n11": {
           "price": 11231.91,
           "list_price": 12799.9,
@@ -21799,10 +21910,11 @@
       },
       "total_reviews": 3,
       "present_on": [
+        "hb",
         "n11",
         "shopify"
       ],
-      "platform_count": 2,
+      "platform_count": 3,
       "price_min": 11231.91,
       "price_max": 11659.9,
       "price_spread_pct": 3.8,
