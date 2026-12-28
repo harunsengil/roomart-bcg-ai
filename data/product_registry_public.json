@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T14:07:24.475472+00:00",
+    "generated_at": "2026-12-28T14:43:47.152069+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "hb",
@@ -31617,6 +31617,78 @@
       "price_spread_pct": null,
       "price_conflict": false
     },
+    "2845": {
+      "stock_code": "2845",
+      "name": "Atina Çok Raflı Kitaplık, Dekoratif Kitaplık, Geniş Kitaplık ",
+      "category": "Kitaplıklı Çalışma Masası",
+      "platforms": {
+        "n11": {
+          "price": 4039.9,
+          "list_price": 4039.9,
+          "url": "https://www.n11.com/urun/atina-cok-rafli-kitaplik-dekoratif-kitaplik-genis-kitaplik-83665118",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 4039.9,
+      "price_max": 4039.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "2846": {
+      "stock_code": "2846",
+      "name": "Atina Çok Raflı Kitaplık, Dekoratif Kitaplık ",
+      "category": "Kitaplıklı Çalışma Masası",
+      "platforms": {
+        "n11": {
+          "price": 4039.9,
+          "list_price": 4039.9,
+          "url": "https://www.n11.com/urun/atina-cok-rafli-kitaplik-dekoratif-kitaplik-83665270",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 4039.9,
+      "price_max": 4039.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "2844": {
+      "stock_code": "2844",
+      "name": "Atina Çok Raflı Kitaplık, Dekoratif Kitaplık Beyaz ",
+      "category": "Kitaplıklı Çalışma Masası",
+      "platforms": {
+        "n11": {
+          "price": 4039.9,
+          "list_price": 4039.9,
+          "url": "https://www.n11.com/urun/atina-cok-rafli-kitaplik-dekoratif-kitaplik-beyaz-83665428",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 4039.9,
+      "price_max": 4039.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
     "2850": {
       "stock_code": "2850",
       "name": "Flat Çok Raflı Kitaplık, Dekoratif Kitaplık, Geniş Kitaplık ",
@@ -31662,6 +31734,83 @@
       "platform_count": 1,
       "price_min": 3679.9,
       "price_max": 3679.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "2851": {
+      "stock_code": "2851",
+      "name": "Flat Çok Raflı Kitaplık, Dekoratif Kitaplık Atlantik Çam ",
+      "category": "Kitaplıklı Çalışma Masası",
+      "platforms": {
+        "n11": {
+          "price": 3679.9,
+          "list_price": 3679.9,
+          "url": "https://www.n11.com/urun/flat-cok-rafli-kitaplik-dekoratif-kitaplik-atlantik-cam-83665872",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {
+        "shopify": {
+          "rating": 5.0,
+          "review_count": 2
+        }
+      },
+      "total_reviews": 2,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 3679.9,
+      "price_max": 3679.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "2837": {
+      "stock_code": "2837",
+      "name": "Mono Çok Raflı Kitaplık, Dekoratif Kitaplık, Geniş Kitaplık ",
+      "category": "Kitaplıklı Çalışma Masası",
+      "platforms": {
+        "n11": {
+          "price": 3249.9,
+          "list_price": 3249.9,
+          "url": "https://www.n11.com/urun/mono-cok-rafli-kitaplik-dekoratif-kitaplik-genis-kitaplik-83666097",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "2835": {
+      "stock_code": "2835",
+      "name": "Mono Çok Raflı Kitaplık, Dekoratif Kitaplık, Geniş Kitaplık Beyaz ",
+      "category": "Kitaplıklı Çalışma Masası",
+      "platforms": {
+        "n11": {
+          "price": 3249.9,
+          "list_price": 3249.9,
+          "url": "https://www.n11.com/urun/mono-cok-rafli-kitaplik-dekoratif-kitaplik-genis-kitaplik-beyaz-83666187",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 3249.9,
+      "price_max": 3249.9,
       "price_spread_pct": null,
       "price_conflict": false
     },
@@ -31713,99 +31862,32 @@
       "price_spread_pct": null,
       "price_conflict": false
     },
-    "2845": {
-      "stock_code": "2845",
-      "name": "Atina Çok Raflı Kitaplık, Dekoratif Kitaplık, Geniş Kitaplık ",
-      "category": "Kitaplıklı Çalışma Masası",
+    "2868": {
+      "stock_code": "2868",
+      "name": "Ada Lavabolu Banyo Alt Dolabı + Banyo Üst Dolap + Boy Dolap Siyah ",
+      "category": "Banyo Dolabı",
       "platforms": {
         "n11": {
-          "price": 4039.9,
-          "list_price": 4039.9,
-          "url": "https://www.n11.com/urun/atina-cok-rafli-kitaplik-dekoratif-kitaplik-genis-kitaplik-83665118",
+          "price": 7619.9,
+          "list_price": 7619.9,
+          "url": "https://www.n11.com/urun/ada-lavabolu-banyo-alt-dolabi-banyo-ust-dolap-boy-dolap-siyah-85582104",
           "on_sale": true,
           "price_final": false
         }
       },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 4039.9,
-      "price_max": 4039.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "2844": {
-      "stock_code": "2844",
-      "name": "Atina Çok Raflı Kitaplık, Dekoratif Kitaplık Beyaz ",
-      "category": "Kitaplıklı Çalışma Masası",
-      "platforms": {
-        "n11": {
-          "price": 4039.9,
-          "list_price": 4039.9,
-          "url": "https://www.n11.com/urun/atina-cok-rafli-kitaplik-dekoratif-kitaplik-beyaz-83665428",
-          "on_sale": true,
-          "price_final": false
+      "reviews": {
+        "shopify": {
+          "rating": 5.0,
+          "review_count": 1
         }
       },
-      "reviews": {},
-      "total_reviews": 0,
+      "total_reviews": 1,
       "present_on": [
         "n11"
       ],
       "platform_count": 1,
-      "price_min": 4039.9,
-      "price_max": 4039.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "2837": {
-      "stock_code": "2837",
-      "name": "Mono Çok Raflı Kitaplık, Dekoratif Kitaplık, Geniş Kitaplık ",
-      "category": "Kitaplıklı Çalışma Masası",
-      "platforms": {
-        "n11": {
-          "price": 3249.9,
-          "list_price": 3249.9,
-          "url": "https://www.n11.com/urun/mono-cok-rafli-kitaplik-dekoratif-kitaplik-genis-kitaplik-83666097",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 3249.9,
-      "price_max": 3249.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "2835": {
-      "stock_code": "2835",
-      "name": "Mono Çok Raflı Kitaplık, Dekoratif Kitaplık, Geniş Kitaplık Beyaz ",
-      "category": "Kitaplıklı Çalışma Masası",
-      "platforms": {
-        "n11": {
-          "price": 3249.9,
-          "list_price": 3249.9,
-          "url": "https://www.n11.com/urun/mono-cok-rafli-kitaplik-dekoratif-kitaplik-genis-kitaplik-beyaz-83666187",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 3249.9,
-      "price_max": 3249.9,
+      "price_min": 7619.9,
+      "price_max": 7619.9,
       "price_spread_pct": null,
       "price_conflict": false
     },
@@ -31881,88 +31963,6 @@
       "price_spread_pct": null,
       "price_conflict": false
     },
-    "2868": {
-      "stock_code": "2868",
-      "name": "Ada Lavabolu Banyo Alt Dolabı + Banyo Üst Dolap + Boy Dolap Siyah ",
-      "category": "Banyo Dolabı",
-      "platforms": {
-        "n11": {
-          "price": 7619.9,
-          "list_price": 7619.9,
-          "url": "https://www.n11.com/urun/ada-lavabolu-banyo-alt-dolabi-banyo-ust-dolap-boy-dolap-siyah-85582104",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {
-        "shopify": {
-          "rating": 5.0,
-          "review_count": 1
-        }
-      },
-      "total_reviews": 1,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 7619.9,
-      "price_max": 7619.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "2846": {
-      "stock_code": "2846",
-      "name": "Atina Çok Raflı Kitaplık, Dekoratif Kitaplık ",
-      "category": "Kitaplıklı Çalışma Masası",
-      "platforms": {
-        "n11": {
-          "price": 4039.9,
-          "list_price": 4039.9,
-          "url": "https://www.n11.com/urun/atina-cok-rafli-kitaplik-dekoratif-kitaplik-83665270",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 4039.9,
-      "price_max": 4039.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "2851": {
-      "stock_code": "2851",
-      "name": "Flat Çok Raflı Kitaplık, Dekoratif Kitaplık Atlantik Çam ",
-      "category": "Kitaplıklı Çalışma Masası",
-      "platforms": {
-        "n11": {
-          "price": 3679.9,
-          "list_price": 3679.9,
-          "url": "https://www.n11.com/urun/flat-cok-rafli-kitaplik-dekoratif-kitaplik-atlantik-cam-83665872",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {
-        "shopify": {
-          "rating": 5.0,
-          "review_count": 2
-        }
-      },
-      "total_reviews": 2,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 3679.9,
-      "price_max": 3679.9,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
     "2213": {
       "stock_code": "2213",
       "name": "Banyo Dolabı Kulpsuz 2 Kapaklı Mdf 75 Cm Aynalı Banyo Dolabı Atl Atlantik Çam ",
@@ -32032,6 +32032,54 @@
       "platform_count": 1,
       "price_min": 14251.41,
       "price_max": 14251.41,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "A3-W": {
+      "stock_code": "A3-W",
+      "name": "Tek Çekmeceli Ve Kapaklı Çamaşır Ve Kurutma Makinesi Dolabı Mat Beyaz ",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "n11": {
+          "price": 6683.42,
+          "list_price": 8649.9,
+          "url": "https://www.n11.com/urun/tek-cekmeceli-ve-kapakli-camasir-ve-kurutma-makinesi-dolabi-mat-beyaz-66283011",
+          "on_sale": true,
+          "price_final": true
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 6683.42,
+      "price_max": 6683.42,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "A3-S": {
+      "stock_code": "A3-S",
+      "name": "Tek Çekmeceli Ve Kapaklı Çamaşır Ve Kurutma Makinesi Dolap Siyah ",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "n11": {
+          "price": 7415.91,
+          "list_price": 8649.9,
+          "url": "https://www.n11.com/urun/tek-cekmeceli-ve-kapakli-camasir-ve-kurutma-makinesi-dolap-siyah-66283348",
+          "on_sale": true,
+          "price_final": true
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 7415.91,
+      "price_max": 7415.91,
       "price_spread_pct": null,
       "price_conflict": false
     },
@@ -32155,6 +32203,30 @@
       "price_spread_pct": null,
       "price_conflict": false
     },
+    "A1-55": {
+      "stock_code": "A1-55",
+      "name": "2 Çekmeceli Çamaşır Ve Kurutma Makinesi Dolabı, Banyo Dolabı Siyah ",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "n11": {
+          "price": 9148.41,
+          "list_price": 10399.9,
+          "url": "https://www.n11.com/urun/2-cekmeceli-camasir-ve-kurutma-makinesi-dolabi-banyo-dolabi-siyah-66545466",
+          "on_sale": true,
+          "price_final": true
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 9148.41,
+      "price_max": 9148.41,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
     "A1-S": {
       "stock_code": "A1-S",
       "name": "2 Çekmeceli Çamaşır Ve Kurutma Makinesi Dolabı, Banyo Dolabı Atl Atlantik Çam ",
@@ -32176,6 +32248,30 @@
       "platform_count": 1,
       "price_min": 9148.41,
       "price_max": 9148.41,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "2791": {
+      "stock_code": "2791",
+      "name": "2 Çekmeceli Çamaşır Ve Kurutma Makinesi Dolabı + Üst Dolap Atlntk Atlantik Çam ",
+      "category": "Çamaşır Makinesi Dolabı",
+      "platforms": {
+        "n11": {
+          "price": 12325.41,
+          "list_price": 14239.9,
+          "url": "https://www.n11.com/urun/2-cekmeceli-camasir-ve-kurutma-makinesi-dolabi-ust-dolap-atlntk-atlantik-cam-66444272",
+          "on_sale": true,
+          "price_final": true
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 12325.41,
+      "price_max": 12325.41,
       "price_spread_pct": null,
       "price_conflict": false
     },
@@ -32224,102 +32320,6 @@
       "platform_count": 1,
       "price_min": 13949.91,
       "price_max": 13949.91,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "A3-W": {
-      "stock_code": "A3-W",
-      "name": "Tek Çekmeceli Ve Kapaklı Çamaşır Ve Kurutma Makinesi Dolabı Mat Beyaz ",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "n11": {
-          "price": 6683.42,
-          "list_price": 8649.9,
-          "url": "https://www.n11.com/urun/tek-cekmeceli-ve-kapakli-camasir-ve-kurutma-makinesi-dolabi-mat-beyaz-66283011",
-          "on_sale": true,
-          "price_final": true
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 6683.42,
-      "price_max": 6683.42,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "A3-S": {
-      "stock_code": "A3-S",
-      "name": "Tek Çekmeceli Ve Kapaklı Çamaşır Ve Kurutma Makinesi Dolap Siyah ",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "n11": {
-          "price": 7415.91,
-          "list_price": 8649.9,
-          "url": "https://www.n11.com/urun/tek-cekmeceli-ve-kapakli-camasir-ve-kurutma-makinesi-dolap-siyah-66283348",
-          "on_sale": true,
-          "price_final": true
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 7415.91,
-      "price_max": 7415.91,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "A1-55": {
-      "stock_code": "A1-55",
-      "name": "2 Çekmeceli Çamaşır Ve Kurutma Makinesi Dolabı, Banyo Dolabı Siyah ",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "n11": {
-          "price": 9148.41,
-          "list_price": 10399.9,
-          "url": "https://www.n11.com/urun/2-cekmeceli-camasir-ve-kurutma-makinesi-dolabi-banyo-dolabi-siyah-66545466",
-          "on_sale": true,
-          "price_final": true
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 9148.41,
-      "price_max": 9148.41,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
-    "2791": {
-      "stock_code": "2791",
-      "name": "2 Çekmeceli Çamaşır Ve Kurutma Makinesi Dolabı + Üst Dolap Atlntk Atlantik Çam ",
-      "category": "Çamaşır Makinesi Dolabı",
-      "platforms": {
-        "n11": {
-          "price": 12325.41,
-          "list_price": 14239.9,
-          "url": "https://www.n11.com/urun/2-cekmeceli-camasir-ve-kurutma-makinesi-dolabi-ust-dolap-atlntk-atlantik-cam-66444272",
-          "on_sale": true,
-          "price_final": true
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 12325.41,
-      "price_max": 12325.41,
       "price_spread_pct": null,
       "price_conflict": false
     },
@@ -32496,30 +32496,6 @@
       "price_spread_pct": null,
       "price_conflict": false
     },
-    "2645": {
-      "stock_code": "2645",
-      "name": "Hera Çalışma Masası , Çocuk Masası, Ofis Masası Atlantik Çam - Antrasit ",
-      "category": "Kitaplıklı Çalışma Masası",
-      "platforms": {
-        "n11": {
-          "price": 3660.63,
-          "list_price": 4099.9,
-          "url": "https://www.n11.com/urun/hera-calisma-masasi-cocuk-masasi-ofis-masasi-atlantik-cam-antrasit-60660472",
-          "on_sale": true,
-          "price_final": false
-        }
-      },
-      "reviews": {},
-      "total_reviews": 0,
-      "present_on": [
-        "n11"
-      ],
-      "platform_count": 1,
-      "price_min": 3660.63,
-      "price_max": 3660.63,
-      "price_spread_pct": null,
-      "price_conflict": false
-    },
     "2711": {
       "stock_code": "2711",
       "name": "Moka Suntalam Mutfak Rafı Malzeme Dolabı 4 Raflı Çok Amaçlı Dolap Mat Beyaz ",
@@ -32642,6 +32618,30 @@
       "platform_count": 1,
       "price_min": 1383.84,
       "price_max": 1383.84,
+      "price_spread_pct": null,
+      "price_conflict": false
+    },
+    "2645": {
+      "stock_code": "2645",
+      "name": "Hera Çalışma Masası , Çocuk Masası, Ofis Masası Atlantik Çam - Antrasit ",
+      "category": "Kitaplıklı Çalışma Masası",
+      "platforms": {
+        "n11": {
+          "price": 3660.63,
+          "list_price": 4099.9,
+          "url": "https://www.n11.com/urun/hera-calisma-masasi-cocuk-masasi-ofis-masasi-atlantik-cam-antrasit-60660472",
+          "on_sale": true,
+          "price_final": false
+        }
+      },
+      "reviews": {},
+      "total_reviews": 0,
+      "present_on": [
+        "n11"
+      ],
+      "platform_count": 1,
+      "price_min": 3660.63,
+      "price_max": 3660.63,
       "price_spread_pct": null,
       "price_conflict": false
     },

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T14:07:22.945448+00:00",
+    "generated_at": "2026-12-28T14:43:45.625313+00:00",
     "snapshot_days": 11,
     "latest_snapshot": "2026-10-26",
     "has_velocity": true,
@@ -611,6 +611,33 @@
   ],
   "matches": [
     {
+      "our_id": "920575159",
+      "our_name": "ROOMART Çamaşır-Kurutma Makinesi Alt Dolabı Kapaklı Banyo Alt Dolap",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-alt-dolabi-kapakli-banyo-alt-dolap-p-920575159?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 3599,
+      "our_rating": 4.4,
+      "our_reviews": 25,
+      "bcg_class": "QUESTION_MARK",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Mısra Beyaz",
+          "price": 3549,
+          "rating": 4.3,
+          "reviews": 972,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-misra-beyaz-p-934293587?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1675/prod/QC/20250508/10/fec148de-7601-3841-aef8-5d3902d845ca/1_org_zoom.jpg",
+          "score": 0.7203,
+          "rescued": false,
+          "price_delta_pct": -1,
+          "rating_delta": -0.1,
+          "review_delta": 947
+        }
+      ]
+    },
+    {
       "our_id": "920561584",
       "our_name": "ROOMART Çamaşır-Kurutma Makinesi Dolabı Kapaklı Banyo Dolabı",
       "category": "Çamaşır Makinesi Dolabı",
@@ -634,745 +661,6 @@
           "price_delta_pct": -8,
           "rating_delta": -3.5,
           "review_delta": -43
-        }
-      ]
-    },
-    {
-      "our_id": "1143914128",
-      "our_name": "ROOMART Defne Kahve Köşesi, Çok Amaçlı Dolap, 4 Kapaklı Kiler Dolabı, Mutfak Dolabı 90 cm",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/defne-kahve-kosesi-cok-amacli-dolap-4-kapakli-kiler-dolabi-mutfak-dolabi-90-cm-p-1143914128?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 7200,
-      "our_rating": 5.0,
-      "our_reviews": 11,
-      "bcg_class": "DOG",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.8111,
-          "rescued": false,
-          "price_delta_pct": -4,
-          "rating_delta": -1.5,
-          "review_delta": 9
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.7674,
-          "rescued": false,
-          "price_delta_pct": -9,
-          "rating_delta": -0.3,
-          "review_delta": 247
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.742,
-          "rescued": false,
-          "price_delta_pct": -10,
-          "rating_delta": -0.2,
-          "review_delta": 1031
-        }
-      ]
-    },
-    {
-      "our_id": "885510233",
-      "our_name": "ROOMART Venedik Kahve Köşesi, Çok Amaçlı Dolap, 2 Kapaklı 1 Çekmeceli Kiler Dolabı, Mutfak Dolabı",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/venedik-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-885510233?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 7399,
-      "our_rating": 4.5,
-      "our_reviews": 181,
-      "bcg_class": "STAR",
-      "competitors": [
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.7864,
-          "rescued": false,
-          "price_delta_pct": -11,
-          "rating_delta": 0.2,
-          "review_delta": 77
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.7774,
-          "rescued": false,
-          "price_delta_pct": -7,
-          "rating_delta": -1.0,
-          "review_delta": -161
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.7594,
-          "rescued": false,
-          "price_delta_pct": -13,
-          "rating_delta": 0.3,
-          "review_delta": 861
-        }
-      ]
-    },
-    {
-      "our_id": "920562678",
-      "our_name": "ROOMART Çamaşır-Kurutma Makinesi Dolabı Kapaklı Banyo Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-dolabi-kapakli-banyo-dolabi-p-920562678?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 5599,
-      "our_rating": 4.5,
-      "our_reviews": 72,
-      "bcg_class": "STAR",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Banyo Dolabı Yakamoz Beyaz",
-          "price": 5149,
-          "rating": 1.0,
-          "reviews": 1,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-yakamoz-beyaz-p-1158226399?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1906/prod/QC_PREP/20260619/14/a215f012-60a2-3d8d-80d6-568ae3ed33a7/1_org_zoom.jpg",
-          "score": 0.7723,
-          "rescued": false,
-          "price_delta_pct": -8,
-          "rating_delta": -3.5,
-          "review_delta": -71
-        }
-      ]
-    },
-    {
-      "our_id": "1143914080",
-      "our_name": "ROOMART Defne Kahve Köşesi, Çok Amaçlı Dolap, 4 Kapaklı Kiler Dolabı, Mutfak Dolabı 90 cm",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/defne-kahve-kosesi-cok-amacli-dolap-4-kapakli-kiler-dolabi-mutfak-dolabi-90-cm-p-1143914080?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 7200,
-      "our_rating": 4.8,
-      "our_reviews": 5,
-      "bcg_class": "DOG",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.8111,
-          "rescued": false,
-          "price_delta_pct": -4,
-          "rating_delta": -1.3,
-          "review_delta": 15
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.7674,
-          "rescued": false,
-          "price_delta_pct": -9,
-          "rating_delta": -0.1,
-          "review_delta": 253
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.742,
-          "rescued": false,
-          "price_delta_pct": -10,
-          "rating_delta": 0.0,
-          "review_delta": 1037
-        }
-      ]
-    },
-    {
-      "our_id": "1143914275",
-      "our_name": "ROOMART Defne Kahve Köşesi, Çok Amaçlı Dolap, 4 Kapaklı Kiler Dolabı, Mutfak Dolabı 90 cm",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/defne-kahve-kosesi-cok-amacli-dolap-4-kapakli-kiler-dolabi-mutfak-dolabi-90-cm-p-1143914275?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 7200,
-      "our_rating": 5.0,
-      "our_reviews": 5,
-      "bcg_class": "DOG",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.8111,
-          "rescued": false,
-          "price_delta_pct": -4,
-          "rating_delta": -1.5,
-          "review_delta": 15
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.7674,
-          "rescued": false,
-          "price_delta_pct": -9,
-          "rating_delta": -0.3,
-          "review_delta": 253
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.742,
-          "rescued": false,
-          "price_delta_pct": -10,
-          "rating_delta": -0.2,
-          "review_delta": 1037
-        }
-      ]
-    },
-    {
-      "our_id": "897254452",
-      "our_name": "ROOMART Çamaşır-kurutma Makinesi Dolabı Kapaklı Üst Dolabı Banyo Dolabı 65 cm",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-dolabi-kapakli-ust-dolabi-banyo-dolabi-65-cm-p-897254452?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 2334,
-      "our_rating": 5.0,
-      "our_reviews": 8,
-      "bcg_class": "QUESTION_MARK",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Antrasit",
-          "price": 2371,
-          "rating": 3.9,
-          "reviews": 90,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-antrasit-p-1077206807?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251229/09/6deb92a3-bbc9-3887-896b-4e3761c9ceac/1_org_zoom.jpg",
-          "score": 0.7193,
-          "rescued": false,
-          "price_delta_pct": 2,
-          "rating_delta": -1.1,
-          "review_delta": 82
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Beyaz",
-          "price": 2384,
-          "rating": 4.1,
-          "reviews": 232,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-beyaz-p-1077206940?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251229/09/86b96b93-8ac1-3b07-9cdb-56421401c20b/1_org_zoom.jpg",
-          "score": 0.7165,
-          "rescued": false,
-          "price_delta_pct": 2,
-          "rating_delta": -0.9,
-          "review_delta": 224
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Çam",
-          "price": 2394,
-          "rating": 4.1,
-          "reviews": 120,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-cam-p-1077206806?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1804/prod/QC_PREP/20251229/09/bf318c21-3a8c-3809-9dc4-6de021250cab/1_org_zoom.jpg",
-          "score": 0.7144,
-          "rescued": false,
-          "price_delta_pct": 3,
-          "rating_delta": -0.9,
-          "review_delta": 112
-        }
-      ]
-    },
-    {
-      "our_id": "885510279",
-      "our_name": "ROOMART Venedik Kahve Köşesi, Çok Amaçlı Dolap, 2 Kapaklı 1 Çekmeceli Kiler Dolabı, Mutfak Dolabı",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/venedik-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-885510279?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 7399,
-      "our_rating": 4.6,
-      "our_reviews": 214,
-      "bcg_class": "STAR",
-      "competitors": [
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.7864,
-          "rescued": false,
-          "price_delta_pct": -11,
-          "rating_delta": 0.1,
-          "review_delta": 44
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.7774,
-          "rescued": false,
-          "price_delta_pct": -7,
-          "rating_delta": -1.1,
-          "review_delta": -194
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.7594,
-          "rescued": false,
-          "price_delta_pct": -13,
-          "rating_delta": 0.2,
-          "review_delta": 828
-        }
-      ]
-    },
-    {
-      "our_id": "962096793",
-      "our_name": "ROOMART 60 cm Ledli Kahve Köşesi, Çok Amaçlı Dolap,2 Kapaklı 1 Çekmeceli Kiler Dolabı,Mutfak Dolabı",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/60-cm-ledli-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-962096793?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 6449,
-      "our_rating": 4.4,
-      "our_reviews": 52,
-      "bcg_class": "STAR",
-      "competitors": [
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.8157,
-          "rescued": false,
-          "price_delta_pct": 2,
-          "rating_delta": 0.3,
-          "review_delta": 206
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.8055,
-          "rescued": false,
-          "price_delta_pct": 0,
-          "rating_delta": 0.4,
-          "review_delta": 990
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.7607,
-          "rescued": false,
-          "price_delta_pct": 7,
-          "rating_delta": -0.9,
-          "review_delta": -32
-        }
-      ]
-    },
-    {
-      "our_id": "885510344",
-      "our_name": "ROOMART Venedik Kahve Köşesi, Çok Amaçlı Dolap, 2 Kapaklı 1 Çekmeceli Kiler Dolabı, Mutfak Dolabı",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/venedik-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-885510344?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 7399,
-      "our_rating": 4.4,
-      "our_reviews": 278,
-      "bcg_class": "STAR",
-      "competitors": [
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.7864,
-          "rescued": false,
-          "price_delta_pct": -11,
-          "rating_delta": 0.3,
-          "review_delta": -20
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.7774,
-          "rescued": false,
-          "price_delta_pct": -7,
-          "rating_delta": -0.9,
-          "review_delta": -258
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.7594,
-          "rescued": false,
-          "price_delta_pct": -13,
-          "rating_delta": 0.4,
-          "review_delta": 764
-        }
-      ]
-    },
-    {
-      "our_id": "1143914048",
-      "our_name": "ROOMART Defne Kahve Köşesi, Çok Amaçlı Dolap, 4 Kapaklı Kiler Dolabı, Mutfak Dolabı 90 cm",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/defne-kahve-kosesi-cok-amacli-dolap-4-kapakli-kiler-dolabi-mutfak-dolabi-90-cm-p-1143914048?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 7200,
-      "our_rating": 4.6,
-      "our_reviews": 10,
-      "bcg_class": "DOG",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.8111,
-          "rescued": false,
-          "price_delta_pct": -4,
-          "rating_delta": -1.1,
-          "review_delta": 10
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.7674,
-          "rescued": false,
-          "price_delta_pct": -9,
-          "rating_delta": 0.1,
-          "review_delta": 248
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.742,
-          "rescued": false,
-          "price_delta_pct": -10,
-          "rating_delta": 0.2,
-          "review_delta": 1032
-        }
-      ]
-    },
-    {
-      "our_id": "920574329",
-      "our_name": "ROOMART Çamaşır-Kurutma Makinesi Alt Dolabı Kapaklı Banyo Alt Dolap",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-alt-dolabi-kapakli-banyo-alt-dolap-p-920574329?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 3599,
-      "our_rating": 4.4,
-      "our_reviews": 69,
-      "bcg_class": "STAR",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Mısra Beyaz",
-          "price": 3549,
-          "rating": 4.3,
-          "reviews": 972,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-misra-beyaz-p-934293587?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1675/prod/QC/20250508/10/fec148de-7601-3841-aef8-5d3902d845ca/1_org_zoom.jpg",
-          "score": 0.7203,
-          "rescued": false,
-          "price_delta_pct": -1,
-          "rating_delta": -0.1,
-          "review_delta": 903
-        }
-      ]
-    },
-    {
-      "our_id": "367009664",
-      "our_name": "ROOMART Çamaşır Ve Kurutma Makinesi Dolabı Mat Beyaz",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/camasir-ve-kurutma-makinesi-dolabi-mat-beyaz-p-367009664?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 6699,
-      "our_rating": 4.6,
-      "our_reviews": 236,
-      "bcg_class": "CASH_COW",
-      "competitors": [
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani KD123 Çamaşır Ve Kurutma Makinesi Dolabı Çekmeceli Banyo Dolabı Beyaz",
-          "price": 6850,
-          "rating": 4.6,
-          "reviews": 142,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-kd113-camasir-ve-kurutma-makinesi-dolabi-cekmeceli-banyo-dolabi-beyaz-p-903845443?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1764/prod/QC_ENRICHMENT/20251001/15/757e1e7f-8db7-3909-a676-4f21a6d38282/1_org_zoom.jpg",
-          "score": 0.7665,
-          "rescued": false,
-          "price_delta_pct": 2,
-          "rating_delta": 0.0,
-          "review_delta": -94
-        }
-      ]
-    },
-    {
-      "our_id": "877720999",
-      "our_name": "ROOMART Tek Çekmeceli ve Kapaklı  Çamaşır ve Kurutma Makinesi Dolabı, Banyo Dolabı",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/tek-cekmeceli-ve-kapakli-camasir-ve-kurutma-makinesi-dolabi-banyo-dolabi-p-877720999?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 7699,
-      "our_rating": 5.0,
-      "our_reviews": 3,
-      "bcg_class": "DOG",
-      "competitors": [
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani KD123 Çamaşır Ve Kurutma Makinesi Dolabı Çekmeceli Banyo Dolabı Beyaz",
-          "price": 6850,
-          "rating": 4.6,
-          "reviews": 142,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-kd113-camasir-ve-kurutma-makinesi-dolabi-cekmeceli-banyo-dolabi-beyaz-p-903845443?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1764/prod/QC_ENRICHMENT/20251001/15/757e1e7f-8db7-3909-a676-4f21a6d38282/1_org_zoom.jpg",
-          "score": 0.7449,
-          "rescued": false,
-          "price_delta_pct": -11,
-          "rating_delta": -0.4,
-          "review_delta": 139
-        }
-      ]
-    },
-    {
-      "our_id": "877183321",
-      "our_name": "ROOMART Luna Çamaşır Sepetli Çamaşır makinesi Dolabı , Kirli Sepetli Çok Amaçlı Dolap",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/luna-camasir-sepetli-camasir-makinesi-dolabi-kirli-sepetli-cok-amacli-dolap-p-877183321?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 5379,
-      "our_rating": 4.7,
-      "our_reviews": 41,
-      "bcg_class": "STAR",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çok Amaçlı Dolap Banyo Dolabı Kirli Çamaşır Sepeti Dolabı Şelale Çam",
-          "price": 5260,
-          "rating": 4.0,
-          "reviews": 12,
-          "url": "https://www.trendyol.com/bofigo/cok-amacli-dolap-banyo-dolabi-kirli-camasir-sepeti-dolabi-selale-cam-p-1134318668?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1857/prod/QC_ENRICHMENT/20260420/08/f909aa91-5e7e-3fce-b75a-9cd70a27d978/1_org_zoom.jpg",
-          "score": 0.7197,
-          "rescued": false,
-          "price_delta_pct": -2,
-          "rating_delta": -0.7,
-          "review_delta": -29
-        }
-      ]
-    },
-    {
-      "our_id": "962096802",
-      "our_name": "ROOMART 60 cm Ledli Kahve Köşesi, Çok Amaçlı Dolap,2 Kapaklı 1 Çekmeceli Kiler Dolabı,Mutfak Dolabı",
-      "category": "Kahve Köşesi",
-      "our_url": "https://www.trendyol.com/roomart/60-cm-ledli-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-962096802?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 6449,
-      "our_rating": 4.5,
-      "our_reviews": 50,
-      "bcg_class": "STAR",
-      "competitors": [
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
-          "price": 6550,
-          "rating": 4.7,
-          "reviews": 258,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
-          "score": 0.8157,
-          "rescued": false,
-          "price_delta_pct": 2,
-          "rating_delta": 0.2,
-          "review_delta": 208
-        },
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
-          "price": 6450,
-          "rating": 4.8,
-          "reviews": 1042,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
-          "score": 0.8055,
-          "rescued": false,
-          "price_delta_pct": 0,
-          "rating_delta": 0.3,
-          "review_delta": 992
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
-          "price": 6880,
-          "rating": 3.5,
-          "reviews": 20,
-          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
-          "score": 0.7607,
-          "rescued": false,
-          "price_delta_pct": 7,
-          "rating_delta": -1.0,
-          "review_delta": -30
-        }
-      ]
-    },
-    {
-      "our_id": "472877125",
-      "our_name": "ROOMART Design Çamaşır Ve Kurutma Makinesi Dolabı Raylı Çekmeceli Lüx 35002",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/design-camasir-ve-kurutma-makinesi-dolabi-rayli-cekmeceli-lux-35002-p-472877125?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 6699,
-      "our_rating": 4.7,
-      "our_reviews": 82,
-      "bcg_class": "CASH_COW",
-      "competitors": [
-        {
-          "brand": "Rani Mobilya",
-          "name": "Rani Mobilya Rani KD123 Çamaşır Ve Kurutma Makinesi Dolabı Çekmeceli Banyo Dolabı Beyaz",
-          "price": 6850,
-          "rating": 4.6,
-          "reviews": 142,
-          "url": "https://www.trendyol.com/rani-mobilya/rani-kd113-camasir-ve-kurutma-makinesi-dolabi-cekmeceli-banyo-dolabi-beyaz-p-903845443?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1764/prod/QC_ENRICHMENT/20251001/15/757e1e7f-8db7-3909-a676-4f21a6d38282/1_org_zoom.jpg",
-          "score": 0.716,
-          "rescued": false,
-          "price_delta_pct": 2,
-          "rating_delta": -0.1,
-          "review_delta": 60
-        }
-      ]
-    },
-    {
-      "our_id": "877182347",
-      "our_name": "ROOMART Luna Çamaşır Sepetli Çamaşır makinesi Dolabı , Kirli Sepetli Çok Amaçlı Dolap",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/luna-camasir-sepetli-camasir-makinesi-dolabi-kirli-sepetli-cok-amacli-dolap-p-877182347?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 5379,
-      "our_rating": 5.0,
-      "our_reviews": 24,
-      "bcg_class": "QUESTION_MARK",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çok Amaçlı Dolap Banyo Dolabı Kirli Çamaşır Sepeti Dolabı Şelale Çam",
-          "price": 5260,
-          "rating": 4.0,
-          "reviews": 12,
-          "url": "https://www.trendyol.com/bofigo/cok-amacli-dolap-banyo-dolabi-kirli-camasir-sepeti-dolabi-selale-cam-p-1134318668?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1857/prod/QC_ENRICHMENT/20260420/08/f909aa91-5e7e-3fce-b75a-9cd70a27d978/1_org_zoom.jpg",
-          "score": 0.7197,
-          "rescued": false,
-          "price_delta_pct": -2,
-          "rating_delta": -1.0,
-          "review_delta": -12
         }
       ]
     },
@@ -1432,70 +720,15 @@
       ]
     },
     {
-      "our_id": "897265048",
-      "our_name": "ROOMART Çamaşır-kurutma Makinesi Dolabı Kapaksız Banyo Dolabı 65 cm",
-      "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-dolabi-kapaksiz-banyo-dolabi-65-cm-p-897265048?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
-      "our_image": null,
-      "our_price": 2429,
-      "our_rating": 4.1,
-      "our_reviews": 21,
-      "bcg_class": "QUESTION_MARK",
-      "competitors": [
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Çam",
-          "price": 2394,
-          "rating": 4.1,
-          "reviews": 120,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-cam-p-1077206806?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1804/prod/QC_PREP/20251229/09/bf318c21-3a8c-3809-9dc4-6de021250cab/1_org_zoom.jpg",
-          "score": 0.7429,
-          "rescued": false,
-          "price_delta_pct": -1,
-          "rating_delta": 0.0,
-          "review_delta": 99
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Beyaz",
-          "price": 2384,
-          "rating": 4.1,
-          "reviews": 232,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-beyaz-p-1077206940?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251229/09/86b96b93-8ac1-3b07-9cdb-56421401c20b/1_org_zoom.jpg",
-          "score": 0.7408,
-          "rescued": false,
-          "price_delta_pct": -2,
-          "rating_delta": 0.0,
-          "review_delta": 211
-        },
-        {
-          "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Antrasit",
-          "price": 2371,
-          "rating": 3.9,
-          "reviews": 90,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-antrasit-p-1077206807?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251229/09/6deb92a3-bbc9-3887-896b-4e3761c9ceac/1_org_zoom.jpg",
-          "score": 0.7381,
-          "rescued": false,
-          "price_delta_pct": -2,
-          "rating_delta": -0.2,
-          "review_delta": 69
-        }
-      ]
-    },
-    {
-      "our_id": "920561495",
+      "our_id": "920562678",
       "our_name": "ROOMART Çamaşır-Kurutma Makinesi Dolabı Kapaklı Banyo Dolabı",
       "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-dolabi-kapakli-banyo-dolabi-p-920561495?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-dolabi-kapakli-banyo-dolabi-p-920562678?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
       "our_image": null,
       "our_price": 5599,
-      "our_rating": 4.6,
-      "our_reviews": 19,
-      "bcg_class": "QUESTION_MARK",
+      "our_rating": 4.5,
+      "our_reviews": 72,
+      "bcg_class": "STAR",
       "competitors": [
         {
           "brand": "Bofigo",
@@ -1508,20 +741,75 @@
           "score": 0.7723,
           "rescued": false,
           "price_delta_pct": -8,
-          "rating_delta": -3.6,
-          "review_delta": -18
+          "rating_delta": -3.5,
+          "review_delta": -71
         }
       ]
     },
     {
-      "our_id": "920575303",
+      "our_id": "962096802",
+      "our_name": "ROOMART 60 cm Ledli Kahve Köşesi, Çok Amaçlı Dolap,2 Kapaklı 1 Çekmeceli Kiler Dolabı,Mutfak Dolabı",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/60-cm-ledli-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-962096802?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 6449,
+      "our_rating": 4.5,
+      "our_reviews": 50,
+      "bcg_class": "STAR",
+      "competitors": [
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.8157,
+          "rescued": false,
+          "price_delta_pct": 2,
+          "rating_delta": 0.2,
+          "review_delta": 208
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.8055,
+          "rescued": false,
+          "price_delta_pct": 0,
+          "rating_delta": 0.3,
+          "review_delta": 992
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.7607,
+          "rescued": false,
+          "price_delta_pct": 7,
+          "rating_delta": -1.0,
+          "review_delta": -30
+        }
+      ]
+    },
+    {
+      "our_id": "920574329",
       "our_name": "ROOMART Çamaşır-Kurutma Makinesi Alt Dolabı Kapaklı Banyo Alt Dolap",
       "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-alt-dolabi-kapakli-banyo-alt-dolap-p-920575303?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-alt-dolabi-kapakli-banyo-alt-dolap-p-920574329?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
       "our_image": null,
       "our_price": 3599,
-      "our_rating": 4.6,
-      "our_reviews": 105,
+      "our_rating": 4.4,
+      "our_reviews": 69,
       "bcg_class": "STAR",
       "competitors": [
         {
@@ -1535,8 +823,8 @@
           "score": 0.7203,
           "rescued": false,
           "price_delta_pct": -1,
-          "rating_delta": -0.3,
-          "review_delta": 867
+          "rating_delta": -0.1,
+          "review_delta": 903
         }
       ]
     },
@@ -1592,6 +880,389 @@
           "price_delta_pct": 7,
           "rating_delta": -1.5,
           "review_delta": 18
+        }
+      ]
+    },
+    {
+      "our_id": "920575303",
+      "our_name": "ROOMART Çamaşır-Kurutma Makinesi Alt Dolabı Kapaklı Banyo Alt Dolap",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-alt-dolabi-kapakli-banyo-alt-dolap-p-920575303?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 3599,
+      "our_rating": 4.6,
+      "our_reviews": 105,
+      "bcg_class": "STAR",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Mısra Beyaz",
+          "price": 3549,
+          "rating": 4.3,
+          "reviews": 972,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-misra-beyaz-p-934293587?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1675/prod/QC/20250508/10/fec148de-7601-3841-aef8-5d3902d845ca/1_org_zoom.jpg",
+          "score": 0.7203,
+          "rescued": false,
+          "price_delta_pct": -1,
+          "rating_delta": -0.3,
+          "review_delta": 867
+        }
+      ]
+    },
+    {
+      "our_id": "885510344",
+      "our_name": "ROOMART Venedik Kahve Köşesi, Çok Amaçlı Dolap, 2 Kapaklı 1 Çekmeceli Kiler Dolabı, Mutfak Dolabı",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/venedik-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-885510344?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 7399,
+      "our_rating": 4.4,
+      "our_reviews": 278,
+      "bcg_class": "STAR",
+      "competitors": [
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.7864,
+          "rescued": false,
+          "price_delta_pct": -11,
+          "rating_delta": 0.3,
+          "review_delta": -20
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.7774,
+          "rescued": false,
+          "price_delta_pct": -7,
+          "rating_delta": -0.9,
+          "review_delta": -258
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.7594,
+          "rescued": false,
+          "price_delta_pct": -13,
+          "rating_delta": 0.4,
+          "review_delta": 764
+        }
+      ]
+    },
+    {
+      "our_id": "897254452",
+      "our_name": "ROOMART Çamaşır-kurutma Makinesi Dolabı Kapaklı Üst Dolabı Banyo Dolabı 65 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-dolabi-kapakli-ust-dolabi-banyo-dolabi-65-cm-p-897254452?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 2334,
+      "our_rating": 5.0,
+      "our_reviews": 8,
+      "bcg_class": "QUESTION_MARK",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Antrasit",
+          "price": 2371,
+          "rating": 3.9,
+          "reviews": 90,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-antrasit-p-1077206807?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251229/09/6deb92a3-bbc9-3887-896b-4e3761c9ceac/1_org_zoom.jpg",
+          "score": 0.7193,
+          "rescued": false,
+          "price_delta_pct": 2,
+          "rating_delta": -1.1,
+          "review_delta": 82
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Beyaz",
+          "price": 2384,
+          "rating": 4.1,
+          "reviews": 232,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-beyaz-p-1077206940?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251229/09/86b96b93-8ac1-3b07-9cdb-56421401c20b/1_org_zoom.jpg",
+          "score": 0.7165,
+          "rescued": false,
+          "price_delta_pct": 2,
+          "rating_delta": -0.9,
+          "review_delta": 224
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Çam",
+          "price": 2394,
+          "rating": 4.1,
+          "reviews": 120,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-cam-p-1077206806?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1804/prod/QC_PREP/20251229/09/bf318c21-3a8c-3809-9dc4-6de021250cab/1_org_zoom.jpg",
+          "score": 0.7144,
+          "rescued": false,
+          "price_delta_pct": 3,
+          "rating_delta": -0.9,
+          "review_delta": 112
+        }
+      ]
+    },
+    {
+      "our_id": "877720999",
+      "our_name": "ROOMART Tek Çekmeceli ve Kapaklı  Çamaşır ve Kurutma Makinesi Dolabı, Banyo Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/tek-cekmeceli-ve-kapakli-camasir-ve-kurutma-makinesi-dolabi-banyo-dolabi-p-877720999?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 7699,
+      "our_rating": 5.0,
+      "our_reviews": 3,
+      "bcg_class": "DOG",
+      "competitors": [
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani KD123 Çamaşır Ve Kurutma Makinesi Dolabı Çekmeceli Banyo Dolabı Beyaz",
+          "price": 6850,
+          "rating": 4.6,
+          "reviews": 142,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-kd113-camasir-ve-kurutma-makinesi-dolabi-cekmeceli-banyo-dolabi-beyaz-p-903845443?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1764/prod/QC_ENRICHMENT/20251001/15/757e1e7f-8db7-3909-a676-4f21a6d38282/1_org_zoom.jpg",
+          "score": 0.7449,
+          "rescued": false,
+          "price_delta_pct": -11,
+          "rating_delta": -0.4,
+          "review_delta": 139
+        }
+      ]
+    },
+    {
+      "our_id": "1143914128",
+      "our_name": "ROOMART Defne Kahve Köşesi, Çok Amaçlı Dolap, 4 Kapaklı Kiler Dolabı, Mutfak Dolabı 90 cm",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/defne-kahve-kosesi-cok-amacli-dolap-4-kapakli-kiler-dolabi-mutfak-dolabi-90-cm-p-1143914128?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 7200,
+      "our_rating": 5.0,
+      "our_reviews": 11,
+      "bcg_class": "DOG",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.8111,
+          "rescued": false,
+          "price_delta_pct": -4,
+          "rating_delta": -1.5,
+          "review_delta": 9
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.7674,
+          "rescued": false,
+          "price_delta_pct": -9,
+          "rating_delta": -0.3,
+          "review_delta": 247
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.742,
+          "rescued": false,
+          "price_delta_pct": -10,
+          "rating_delta": -0.2,
+          "review_delta": 1031
+        }
+      ]
+    },
+    {
+      "our_id": "1143914048",
+      "our_name": "ROOMART Defne Kahve Köşesi, Çok Amaçlı Dolap, 4 Kapaklı Kiler Dolabı, Mutfak Dolabı 90 cm",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/defne-kahve-kosesi-cok-amacli-dolap-4-kapakli-kiler-dolabi-mutfak-dolabi-90-cm-p-1143914048?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 7200,
+      "our_rating": 4.6,
+      "our_reviews": 10,
+      "bcg_class": "DOG",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.8111,
+          "rescued": false,
+          "price_delta_pct": -4,
+          "rating_delta": -1.1,
+          "review_delta": 10
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.7674,
+          "rescued": false,
+          "price_delta_pct": -9,
+          "rating_delta": 0.1,
+          "review_delta": 248
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.742,
+          "rescued": false,
+          "price_delta_pct": -10,
+          "rating_delta": 0.2,
+          "review_delta": 1032
+        }
+      ]
+    },
+    {
+      "our_id": "962096793",
+      "our_name": "ROOMART 60 cm Ledli Kahve Köşesi, Çok Amaçlı Dolap,2 Kapaklı 1 Çekmeceli Kiler Dolabı,Mutfak Dolabı",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/60-cm-ledli-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-962096793?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 6449,
+      "our_rating": 4.4,
+      "our_reviews": 52,
+      "bcg_class": "STAR",
+      "competitors": [
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.8157,
+          "rescued": false,
+          "price_delta_pct": 2,
+          "rating_delta": 0.3,
+          "review_delta": 206
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.8055,
+          "rescued": false,
+          "price_delta_pct": 0,
+          "rating_delta": 0.4,
+          "review_delta": 990
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.7607,
+          "rescued": false,
+          "price_delta_pct": 7,
+          "rating_delta": -0.9,
+          "review_delta": -32
+        }
+      ]
+    },
+    {
+      "our_id": "920561495",
+      "our_name": "ROOMART Çamaşır-Kurutma Makinesi Dolabı Kapaklı Banyo Dolabı",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-dolabi-kapakli-banyo-dolabi-p-920561495?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 5599,
+      "our_rating": 4.6,
+      "our_reviews": 19,
+      "bcg_class": "QUESTION_MARK",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Banyo Dolabı Yakamoz Beyaz",
+          "price": 5149,
+          "rating": 1.0,
+          "reviews": 1,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-banyo-dolabi-yakamoz-beyaz-p-1158226399?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1906/prod/QC_PREP/20260619/14/a215f012-60a2-3d8d-80d6-568ae3ed33a7/1_org_zoom.jpg",
+          "score": 0.7723,
+          "rescued": false,
+          "price_delta_pct": -8,
+          "rating_delta": -3.6,
+          "review_delta": -18
+        }
+      ]
+    },
+    {
+      "our_id": "472877125",
+      "our_name": "ROOMART Design Çamaşır Ve Kurutma Makinesi Dolabı Raylı Çekmeceli Lüx 35002",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/design-camasir-ve-kurutma-makinesi-dolabi-rayli-cekmeceli-lux-35002-p-472877125?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 6699,
+      "our_rating": 4.7,
+      "our_reviews": 82,
+      "bcg_class": "CASH_COW",
+      "competitors": [
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani KD123 Çamaşır Ve Kurutma Makinesi Dolabı Çekmeceli Banyo Dolabı Beyaz",
+          "price": 6850,
+          "rating": 4.6,
+          "reviews": 142,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-kd113-camasir-ve-kurutma-makinesi-dolabi-cekmeceli-banyo-dolabi-beyaz-p-903845443?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1764/prod/QC_ENRICHMENT/20251001/15/757e1e7f-8db7-3909-a676-4f21a6d38282/1_org_zoom.jpg",
+          "score": 0.716,
+          "rescued": false,
+          "price_delta_pct": 2,
+          "rating_delta": -0.1,
+          "review_delta": 60
         }
       ]
     },
@@ -1692,29 +1363,358 @@
       ]
     },
     {
-      "our_id": "920575159",
-      "our_name": "ROOMART Çamaşır-Kurutma Makinesi Alt Dolabı Kapaklı Banyo Alt Dolap",
+      "our_id": "367009664",
+      "our_name": "ROOMART Çamaşır Ve Kurutma Makinesi Dolabı Mat Beyaz",
       "category": "Çamaşır Makinesi Dolabı",
-      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-alt-dolabi-kapakli-banyo-alt-dolap-p-920575159?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_url": "https://www.trendyol.com/roomart/camasir-ve-kurutma-makinesi-dolabi-mat-beyaz-p-367009664?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
       "our_image": null,
-      "our_price": 3599,
-      "our_rating": 4.4,
-      "our_reviews": 25,
+      "our_price": 6699,
+      "our_rating": 4.6,
+      "our_reviews": 236,
+      "bcg_class": "CASH_COW",
+      "competitors": [
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani KD123 Çamaşır Ve Kurutma Makinesi Dolabı Çekmeceli Banyo Dolabı Beyaz",
+          "price": 6850,
+          "rating": 4.6,
+          "reviews": 142,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-kd113-camasir-ve-kurutma-makinesi-dolabi-cekmeceli-banyo-dolabi-beyaz-p-903845443?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1764/prod/QC_ENRICHMENT/20251001/15/757e1e7f-8db7-3909-a676-4f21a6d38282/1_org_zoom.jpg",
+          "score": 0.7665,
+          "rescued": false,
+          "price_delta_pct": 2,
+          "rating_delta": 0.0,
+          "review_delta": -94
+        }
+      ]
+    },
+    {
+      "our_id": "897265048",
+      "our_name": "ROOMART Çamaşır-kurutma Makinesi Dolabı Kapaksız Banyo Dolabı 65 cm",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/camasir-kurutma-makinesi-dolabi-kapaksiz-banyo-dolabi-65-cm-p-897265048?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 2429,
+      "our_rating": 4.1,
+      "our_reviews": 21,
       "bcg_class": "QUESTION_MARK",
       "competitors": [
         {
           "brand": "Bofigo",
-          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Mısra Beyaz",
-          "price": 3549,
-          "rating": 4.3,
-          "reviews": 972,
-          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-misra-beyaz-p-934293587?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
-          "image": "https://cdn.dsmcdn.com/ty1675/prod/QC/20250508/10/fec148de-7601-3841-aef8-5d3902d845ca/1_org_zoom.jpg",
-          "score": 0.7203,
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Çam",
+          "price": 2394,
+          "rating": 4.1,
+          "reviews": 120,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-cam-p-1077206806?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1804/prod/QC_PREP/20251229/09/bf318c21-3a8c-3809-9dc4-6de021250cab/1_org_zoom.jpg",
+          "score": 0.7429,
           "rescued": false,
           "price_delta_pct": -1,
+          "rating_delta": 0.0,
+          "review_delta": 99
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Beyaz",
+          "price": 2384,
+          "rating": 4.1,
+          "reviews": 232,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-beyaz-p-1077206940?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251229/09/86b96b93-8ac1-3b07-9cdb-56421401c20b/1_org_zoom.jpg",
+          "score": 0.7408,
+          "rescued": false,
+          "price_delta_pct": -2,
+          "rating_delta": 0.0,
+          "review_delta": 211
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çamaşır Makinesi Dolabı Kurutma Makinesi Dolabı Metal Banyo Dolabı Seda Antrasit",
+          "price": 2371,
+          "rating": 3.9,
+          "reviews": 90,
+          "url": "https://www.trendyol.com/bofigo/camasir-makinesi-dolabi-kurutma-makinesi-dolabi-metal-banyo-dolabi-seda-antrasit-p-1077206807?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1805/prod/QC_PREP/20251229/09/6deb92a3-bbc9-3887-896b-4e3761c9ceac/1_org_zoom.jpg",
+          "score": 0.7381,
+          "rescued": false,
+          "price_delta_pct": -2,
+          "rating_delta": -0.2,
+          "review_delta": 69
+        }
+      ]
+    },
+    {
+      "our_id": "885510279",
+      "our_name": "ROOMART Venedik Kahve Köşesi, Çok Amaçlı Dolap, 2 Kapaklı 1 Çekmeceli Kiler Dolabı, Mutfak Dolabı",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/venedik-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-885510279?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 7399,
+      "our_rating": 4.6,
+      "our_reviews": 214,
+      "bcg_class": "STAR",
+      "competitors": [
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.7864,
+          "rescued": false,
+          "price_delta_pct": -11,
+          "rating_delta": 0.1,
+          "review_delta": 44
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.7774,
+          "rescued": false,
+          "price_delta_pct": -7,
+          "rating_delta": -1.1,
+          "review_delta": -194
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.7594,
+          "rescued": false,
+          "price_delta_pct": -13,
+          "rating_delta": 0.2,
+          "review_delta": 828
+        }
+      ]
+    },
+    {
+      "our_id": "877182347",
+      "our_name": "ROOMART Luna Çamaşır Sepetli Çamaşır makinesi Dolabı , Kirli Sepetli Çok Amaçlı Dolap",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/luna-camasir-sepetli-camasir-makinesi-dolabi-kirli-sepetli-cok-amacli-dolap-p-877182347?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 5379,
+      "our_rating": 5.0,
+      "our_reviews": 24,
+      "bcg_class": "QUESTION_MARK",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çok Amaçlı Dolap Banyo Dolabı Kirli Çamaşır Sepeti Dolabı Şelale Çam",
+          "price": 5260,
+          "rating": 4.0,
+          "reviews": 12,
+          "url": "https://www.trendyol.com/bofigo/cok-amacli-dolap-banyo-dolabi-kirli-camasir-sepeti-dolabi-selale-cam-p-1134318668?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1857/prod/QC_ENRICHMENT/20260420/08/f909aa91-5e7e-3fce-b75a-9cd70a27d978/1_org_zoom.jpg",
+          "score": 0.7197,
+          "rescued": false,
+          "price_delta_pct": -2,
+          "rating_delta": -1.0,
+          "review_delta": -12
+        }
+      ]
+    },
+    {
+      "our_id": "885510233",
+      "our_name": "ROOMART Venedik Kahve Köşesi, Çok Amaçlı Dolap, 2 Kapaklı 1 Çekmeceli Kiler Dolabı, Mutfak Dolabı",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/venedik-kahve-kosesi-cok-amacli-dolap-2-kapakli-1-cekmeceli-kiler-dolabi-mutfak-dolabi-p-885510233?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 7399,
+      "our_rating": 4.5,
+      "our_reviews": 181,
+      "bcg_class": "STAR",
+      "competitors": [
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.7864,
+          "rescued": false,
+          "price_delta_pct": -11,
+          "rating_delta": 0.2,
+          "review_delta": 77
+        },
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.7774,
+          "rescued": false,
+          "price_delta_pct": -7,
+          "rating_delta": -1.0,
+          "review_delta": -161
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.7594,
+          "rescued": false,
+          "price_delta_pct": -13,
+          "rating_delta": 0.3,
+          "review_delta": 861
+        }
+      ]
+    },
+    {
+      "our_id": "1143914275",
+      "our_name": "ROOMART Defne Kahve Köşesi, Çok Amaçlı Dolap, 4 Kapaklı Kiler Dolabı, Mutfak Dolabı 90 cm",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/defne-kahve-kosesi-cok-amacli-dolap-4-kapakli-kiler-dolabi-mutfak-dolabi-90-cm-p-1143914275?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 7200,
+      "our_rating": 5.0,
+      "our_reviews": 5,
+      "bcg_class": "DOG",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.8111,
+          "rescued": false,
+          "price_delta_pct": -4,
+          "rating_delta": -1.5,
+          "review_delta": 15
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.7674,
+          "rescued": false,
+          "price_delta_pct": -9,
+          "rating_delta": -0.3,
+          "review_delta": 253
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.742,
+          "rescued": false,
+          "price_delta_pct": -10,
+          "rating_delta": -0.2,
+          "review_delta": 1037
+        }
+      ]
+    },
+    {
+      "our_id": "1143914080",
+      "our_name": "ROOMART Defne Kahve Köşesi, Çok Amaçlı Dolap, 4 Kapaklı Kiler Dolabı, Mutfak Dolabı 90 cm",
+      "category": "Kahve Köşesi",
+      "our_url": "https://www.trendyol.com/roomart/defne-kahve-kosesi-cok-amacli-dolap-4-kapakli-kiler-dolabi-mutfak-dolabi-90-cm-p-1143914080?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 7200,
+      "our_rating": 4.8,
+      "our_reviews": 5,
+      "bcg_class": "DOG",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo 4 Kapaklı Dolap Çekmeceli Çok Amaçlı Dolap Mutfak Dolabı Kahve Köşesi Kiler Aybüke Beyaz",
+          "price": 6880,
+          "rating": 3.5,
+          "reviews": 20,
+          "url": "https://www.trendyol.com/bofigo/4-kapakli-dolap-cekmeceli-cok-amacli-dolap-mutfak-dolabi-kahve-kosesi-kiler-aybuke-beyaz-p-1082109297?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1809/prod/QC_PREP/20260109/16/7dea6414-2620-353c-9c63-5b7bb48db830/1_org_zoom.jpg",
+          "score": 0.8111,
+          "rescued": false,
+          "price_delta_pct": -4,
+          "rating_delta": -1.3,
+          "review_delta": 15
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz",
+          "price": 6550,
+          "rating": 4.7,
+          "reviews": 258,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-p-801151619?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000034/product/media/images/prod/PIM/20251124/09/929d988b-d564-42d6-b944-48d91bec7029/1_org_zoom.jpg",
+          "score": 0.7674,
+          "rescued": false,
+          "price_delta_pct": -9,
           "rating_delta": -0.1,
-          "review_delta": 947
+          "review_delta": 253
+        },
+        {
+          "brand": "Rani Mobilya",
+          "name": "Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçlı Dolap 4 Kapaklı 1 Çekmeceli Kiler Mutfak Dolabı Beyaz - S. Ceviz",
+          "price": 6450,
+          "rating": 4.8,
+          "reviews": 1042,
+          "url": "https://www.trendyol.com/rani-mobilya/rani-je136-kahve-kosesi-cok-amacli-dolap-4-kapakli-1-cekmeceli-kiler-mutfak-dolabi-beyaz-s-ceviz-p-790778444?boutiqueId=61&merchantId=106735&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1000035/product/media/images/prod/PIM/20251124/09/89f74405-2d79-4c41-aab4-e4728285bb63/1_org_zoom.jpg",
+          "score": 0.742,
+          "rescued": false,
+          "price_delta_pct": -10,
+          "rating_delta": 0.0,
+          "review_delta": 1037
+        }
+      ]
+    },
+    {
+      "our_id": "877183321",
+      "our_name": "ROOMART Luna Çamaşır Sepetli Çamaşır makinesi Dolabı , Kirli Sepetli Çok Amaçlı Dolap",
+      "category": "Çamaşır Makinesi Dolabı",
+      "our_url": "https://www.trendyol.com/roomart/luna-camasir-sepetli-camasir-makinesi-dolabi-kirli-sepetli-cok-amacli-dolap-p-877183321?boutiqueId=61&merchantId=362387&filterOverPriceListings=false&sav=true",
+      "our_image": null,
+      "our_price": 5379,
+      "our_rating": 4.7,
+      "our_reviews": 41,
+      "bcg_class": "STAR",
+      "competitors": [
+        {
+          "brand": "Bofigo",
+          "name": "Bofigo Çok Amaçlı Dolap Banyo Dolabı Kirli Çamaşır Sepeti Dolabı Şelale Çam",
+          "price": 5260,
+          "rating": 4.0,
+          "reviews": 12,
+          "url": "https://www.trendyol.com/bofigo/cok-amacli-dolap-banyo-dolabi-kirli-camasir-sepeti-dolabi-selale-cam-p-1134318668?boutiqueId=61&merchantId=529931&filterOverPriceListings=false&sav=true",
+          "image": "https://cdn.dsmcdn.com/ty1857/prod/QC_ENRICHMENT/20260420/08/f909aa91-5e7e-3fce-b75a-9cd70a27d978/1_org_zoom.jpg",
+          "score": 0.7197,
+          "rescued": false,
+          "price_delta_pct": -2,
+          "rating_delta": -0.7,
+          "review_delta": -29
         }
       ]
     }
@@ -1726,7 +1726,7 @@
       "severity": "HIGH",
       "title": "Kahve Köşesi — fiyatta altımızda rakip",
       "message": "Rani Mobilya 'Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçl' %13 daha ucuz (bizim ROOMART Venedik Kahve Köşesi, Çok Am).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-2",
@@ -1734,7 +1734,7 @@
       "severity": "HIGH",
       "title": "Kahve Köşesi — fiyatta altımızda rakip",
       "message": "Rani Mobilya 'Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçl' %13 daha ucuz (bizim ROOMART Venedik Kahve Köşesi, Çok Am).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-3",
@@ -1742,7 +1742,7 @@
       "severity": "HIGH",
       "title": "Kahve Köşesi — fiyatta altımızda rakip",
       "message": "Rani Mobilya 'Rani Mobilya Rani Je136 Kahve Köşesi Çok Amaçl' %13 daha ucuz (bizim ROOMART Venedik Kahve Köşesi, Çok Am).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-4",
@@ -1750,7 +1750,7 @@
       "severity": "INFO",
       "title": "Banyo Dolabı — yorum lideri AEKA mobilya",
       "message": "AEKA mobilya 7820 yorum vs bizim 4899 (sıra 2/8).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-5",
@@ -1758,7 +1758,7 @@
       "severity": "INFO",
       "title": "Mutfak Adası — yorum lideri AEKA mobilya",
       "message": "AEKA mobilya 1708 yorum vs bizim 346 (sıra 3/5).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-6",
@@ -1766,7 +1766,7 @@
       "severity": "INFO",
       "title": "Kitaplıklı Çalışma Masası — yorum lideri Moonlife",
       "message": "Moonlife 19580 yorum vs bizim 534 (sıra 8/8).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-7",
@@ -1774,7 +1774,7 @@
       "severity": "INFO",
       "title": "Sehpa — yorum lideri ERİZA HOME",
       "message": "ERİZA HOME 2352 yorum vs bizim 210 (sıra 4/8).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-8",
@@ -1782,7 +1782,7 @@
       "severity": "INFO",
       "title": "Kahve Köşesi — yorum lideri Rani Mobilya",
       "message": "Rani Mobilya 9894 yorum vs bizim 861 (sıra 5/5).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-9",
@@ -1790,7 +1790,7 @@
       "severity": "INFO",
       "title": "Kahve Köşesi — hızlı büyüyen rakip",
       "message": "Moonlife bu hafta +153 yorum (talep ivmesi).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     },
     {
       "id": "comp-10",
@@ -1798,7 +1798,7 @@
       "severity": "INFO",
       "title": "Kitaplıklı Çalışma Masası — hızlı büyüyen rakip",
       "message": "Moonlife bu hafta +123 yorum (talep ivmesi).",
-      "timestamp": "2026-12-28T14:07:22.945364+00:00"
+      "timestamp": "2026-12-28T14:43:45.625244+00:00"
     }
   ]
 }
