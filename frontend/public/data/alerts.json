@@ -1,71 +1,53 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T16:21:24.556659+00:00",
-    "total_alerts": 7
+    "last_updated": "2026-12-29T13:50:33.944771+00:00",
+    "total_alerts": 5
   },
   "alerts": [
     {
       "id": "alert-1",
       "type": "OPPORTUNITY",
       "severity": "HIGH",
-      "title": "Banyo Dolabı — yükselen fırsat",
-      "message": "ROOMART Lavabolu Mdf 95 Cm Lotus Çekmeceli Banyo Dolabı + Ay büyüme momentumu yüksek (53/100).",
-      "product_id": "816784935",
-      "timestamp": "2026-12-28T16:21:24.534080+00:00"
+      "title": "Mutfak Adası — yükselen fırsat",
+      "message": "ROOMART Cortado Bar Masası Dolaplı, Kapaklı Mutfak Masası, Y büyüme momentumu yüksek (75/100).",
+      "product_id": "885457375",
+      "timestamp": "2026-12-29T13:50:33.938313+00:00"
     },
     {
       "id": "alert-2",
-      "type": "SUCCESS",
-      "severity": "INFO",
-      "title": "Kahve Köşesi — lider STAR",
-      "message": "ROOMART Venedik Kahve Köşesi, Çok Amaçlı Dolap, 2 Kapaklı 1  pay 100, büyüme 69.",
-      "product_id": "885510279",
-      "timestamp": "2026-12-28T16:21:24.534080+00:00"
+      "type": "OPPORTUNITY",
+      "severity": "HIGH",
+      "title": "Diğer — yükselen fırsat",
+      "message": "ROOMART Luka 4 Gözlü Tek Kapaklı Çok Amaçlı Dolap Ayakkabılı büyüme momentumu yüksek (65/100).",
+      "product_id": "876823360",
+      "timestamp": "2026-12-29T13:50:33.938313+00:00"
     },
     {
       "id": "alert-3",
-      "type": "SUCCESS",
-      "severity": "INFO",
-      "title": "Diğer — lider STAR",
-      "message": "Nord Vestiyer Takımı Kapaklı Askılıklı Ayakkabılık Dolabı, M pay 100, büyüme 65.",
-      "product_id": "1179886797",
-      "timestamp": "2026-12-28T16:21:24.534080+00:00"
+      "type": "OPPORTUNITY",
+      "severity": "HIGH",
+      "title": "Çamaşır Makinesi Dolabı — yükselen fırsat",
+      "message": "ROOMART Dora Banyo Dolabı Kapaklı Çamaşır Ve Kurutma Makines büyüme momentumu yüksek (57/100).",
+      "product_id": "935578551",
+      "timestamp": "2026-12-29T13:50:33.938313+00:00"
     },
     {
       "id": "alert-4",
-      "type": "RISK",
-      "severity": "HIGH",
-      "title": "Banyo Dolabı — yüksek iade riski",
-      "message": "ROOMART '' Lavabolu '' Atlantik - Antrasit Mat Mdf 65 Cm Alt iade/iptal oranı %100. Kalite/lojistik incele.",
-      "product_id": "379194536",
-      "timestamp": "2026-12-28T16:21:24.534080+00:00"
+      "type": "SUCCESS",
+      "severity": "INFO",
+      "title": "Diğer — lider STAR",
+      "message": "ROOMART Glamo Aynalı Makyaj Masası - Tek Çekmeceli, 2 Dolapl pay 100, büyüme 100.",
+      "product_id": "962085213",
+      "timestamp": "2026-12-29T13:50:33.938313+00:00"
     },
     {
       "id": "alert-5",
-      "type": "RISK",
-      "severity": "HIGH",
-      "title": "Çamaşır Makinesi Dolabı — yüksek iade riski",
-      "message": "Çamaşır-kurutma Makinesi Dolabı + Üst Dolabı 2'li Mat Beyaz iade/iptal oranı %83. Kalite/lojistik incele.",
-      "product_id": "456979325",
-      "timestamp": "2026-12-28T16:21:24.534080+00:00"
-    },
-    {
-      "id": "alert-6",
-      "type": "RISK",
+      "type": "SUCCESS",
       "severity": "INFO",
-      "title": "Diğer — kârsız hacim uyarısı",
-      "message": "Gün Işığı Kumlamalı Dokunmatik Ledli Ayna, Banyo Ayna Üst Do hızlı satıyor ama Net Tahsilat %84 (komisyon+promo marjı eritiyor).",
-      "product_id": "1174373102",
-      "timestamp": "2026-12-28T16:21:24.534080+00:00"
-    },
-    {
-      "id": "alert-7",
-      "type": "RISK",
-      "severity": "INFO",
-      "title": "Kitaplıklı Çalışma Masası — kârsız hacim uyarısı",
-      "message": "Astro Oyuncu Masası - Oyun Masası - Gaming Masa - Bilgisayar hızlı satıyor ama Net Tahsilat %84 (komisyon+promo marjı eritiyor).",
-      "product_id": "1216595548",
-      "timestamp": "2026-12-28T16:21:24.534080+00:00"
+      "title": "Mutfak Adası — lider STAR",
+      "message": "ROOMART Milano Bar Masası Dolaplı Yüksek Mutfak Yemek Masası pay 100, büyüme 75.",
+      "product_id": "877650214",
+      "timestamp": "2026-12-29T13:50:33.938313+00:00"
     }
   ]
 }
