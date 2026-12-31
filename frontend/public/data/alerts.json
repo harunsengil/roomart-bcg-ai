@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-30T13:02:47.224189+00:00",
+    "last_updated": "2026-12-31T13:22:56.469498+00:00",
     "total_alerts": 5
   },
   "alerts": [
@@ -11,7 +11,7 @@
       "title": "Mutfak Adası — yükselen fırsat",
       "message": "ROOMART Cortado Bar Masası Dolaplı, Kapaklı Mutfak Masası, Y büyüme momentumu yüksek (75/100).",
       "product_id": "885457375",
-      "timestamp": "2026-12-30T13:02:47.217815+00:00"
+      "timestamp": "2026-12-31T13:22:56.460794+00:00"
     },
     {
       "id": "alert-2",
@@ -20,16 +20,16 @@
       "title": "Diğer — yükselen fırsat",
       "message": "ROOMART Luka 4 Gözlü Tek Kapaklı Çok Amaçlı Dolap Ayakkabılı büyüme momentumu yüksek (65/100).",
       "product_id": "876823360",
-      "timestamp": "2026-12-30T13:02:47.217815+00:00"
+      "timestamp": "2026-12-31T13:22:56.460794+00:00"
     },
     {
       "id": "alert-3",
       "type": "OPPORTUNITY",
       "severity": "HIGH",
       "title": "Çamaşır Makinesi Dolabı — yükselen fırsat",
-      "message": "ROOMART Dora Banyo Dolabı Kapaklı Çamaşır Ve Kurutma Makines büyüme momentumu yüksek (57/100).",
-      "product_id": "935578551",
-      "timestamp": "2026-12-30T13:02:47.217815+00:00"
+      "message": "ROOMART Çamaşır Sepetli Banyo Dolabı, Çok Amaçlı Çekmeceli D büyüme momentumu yüksek (57/100).",
+      "product_id": "820048531",
+      "timestamp": "2026-12-31T13:22:56.460794+00:00"
     },
     {
       "id": "alert-4",
@@ -38,7 +38,7 @@
       "title": "Diğer — lider STAR",
       "message": "ROOMART Glamo Aynalı Makyaj Masası - Tek Çekmeceli, 2 Dolapl pay 100, büyüme 100.",
       "product_id": "962085213",
-      "timestamp": "2026-12-30T13:02:47.217815+00:00"
+      "timestamp": "2026-12-31T13:22:56.460794+00:00"
     },
     {
       "id": "alert-5",
@@ -47,7 +47,7 @@
       "title": "Mutfak Adası — lider STAR",
       "message": "ROOMART Milano Bar Masası Dolaplı Yüksek Mutfak Yemek Masası pay 100, büyüme 75.",
       "product_id": "877650214",
-      "timestamp": "2026-12-30T13:02:47.217815+00:00"
+      "timestamp": "2026-12-31T13:22:56.460794+00:00"
     }
   ]
 }
