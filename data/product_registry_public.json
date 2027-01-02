@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01T13:54:45.965844+00:00",
+    "generated_at": "2027-01-02T12:33:27.657272+00:00",
     "merge_key": "stock_code (yedek: barcode)",
     "platforms": [
       "trendyol",
@@ -8,13 +8,13 @@
       "n11"
     ],
     "total_products": 1235,
-    "multi_platform_count": 1081,
+    "multi_platform_count": 1116,
     "by_platform_count": {
       "trendyol": 1170,
-      "hb": 1095,
+      "hb": 1130,
       "n11": 769
     },
-    "price_conflict_count": 825,
+    "price_conflict_count": 824,
     "public_safe": true,
     "note": "Ciro/satış YOK — yalnız public fiyat+yorum+url."
   },
@@ -30,17 +30,25 @@
           "url": "https://www.trendyol.com/roomart/west-aynali-portmanto-takimi-rafli-kapakli-boy-dolabi-ayakkabilik-askilikli-aynali-boy-dolabi-modu-ler-vestiyer-takimi-p-1278212731?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 15224.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/west-aynali-portmanto-takimi-rafli-kapakli-boy-dolabi-ayakkabilik-askilikli-aynali-boy-dolabi-moduler-vestiyer-takimi-p-HBCV0000WOMNSX",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 14499.9,
-      "price_max": 14499.9,
-      "price_spread_pct": null,
+      "price_max": 15224.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "070.22.159.91.00": {
@@ -54,17 +62,25 @@
           "url": "https://www.trendyol.com/roomart/west-aynali-portmanto-takimi-rafli-kapakli-boy-dolabi-ayakkabilik-askilikli-aynali-boy-dolabi-modu-ler-vestiyer-takimi-p-1278212483?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 15224.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/west-aynali-portmanto-takimi-rafli-kapakli-boy-dolabi-ayakkabilik-askilikli-aynali-boy-dolabi-moduler-vestiyer-takimi-p-HBCV0000WOMOLA",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 14499.9,
-      "price_max": 14499.9,
-      "price_spread_pct": null,
+      "price_max": 15224.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "070.22.159.01.00": {
@@ -78,17 +94,25 @@
           "url": "https://www.trendyol.com/roomart/west-aynali-portmanto-takimi-rafli-kapakli-boy-dolabi-ayakkabilik-askilikli-aynali-boy-dolabi-modu-ler-vestiyer-takimi-p-1278211464?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 15224.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/west-aynali-portmanto-takimi-rafli-kapakli-boy-dolabi-ayakkabilik-askilikli-aynali-boy-dolabi-moduler-vestiyer-takimi-p-HBCV0000WOMPAM",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 14499.9,
-      "price_max": 14499.9,
-      "price_spread_pct": null,
+      "price_max": 15224.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "070.01.114.91.00": {
@@ -102,17 +126,25 @@
           "url": "https://www.trendyol.com/roomart/west-vestiyer-takimi-rafli-kapakli-askilikli-aynali-boy-dolabi-modu-ler-aynali-portmanto-takimi-p-1278203313?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 9764.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/west-vestiyer-takimi-rafli-kapakli-askilikli-aynali-boy-dolabi-moduler-aynali-portmanto-takimi-p-HBCV0000WOMKDF",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 9299.9,
-      "price_max": 9299.9,
-      "price_spread_pct": null,
+      "price_max": 9764.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "070.01.114.01.00": {
@@ -126,17 +158,25 @@
           "url": "https://www.trendyol.com/roomart/west-vestiyer-takimi-rafli-kapakli-askilikli-aynali-boy-dolabi-modu-ler-aynali-portmanto-takimi-p-1278203184?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 9764.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/west-vestiyer-takimi-rafli-kapakli-askilikli-aynali-boy-dolabi-moduler-aynali-portmanto-takimi-p-HBCV0000WOMJ9I",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 9299.9,
-      "price_max": 9299.9,
-      "price_spread_pct": null,
+      "price_max": 9764.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "070.01.114.94.00": {
@@ -150,17 +190,25 @@
           "url": "https://www.trendyol.com/roomart/west-vestiyer-takimi-rafli-kapakli-askilikli-aynali-boy-dolabi-modu-ler-aynali-portmanto-takimi-p-1278198554?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 9764.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/west-vestiyer-takimi-rafli-kapakli-askilikli-aynali-boy-dolabi-moduler-aynali-portmanto-takimi-p-HBCV0000WOMKDS",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 9299.9,
-      "price_max": 9299.9,
-      "price_spread_pct": null,
+      "price_max": 9764.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "072.01.135.94.00": {
@@ -174,17 +222,25 @@
           "url": "https://www.trendyol.com/roomart/vento-aynali-portmanto-takimi-modu-ler-vestiyer-takimi-kapakli-askilikli-ayakkabilik-dolabi-135-cm-p-1278180443?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 12599.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/vento-aynali-portmanto-takimi-moduler-vestiyer-takimi-kapakli-askilikli-ayakkabilik-dolabi-135-cm-p-HBCV0000WOM066",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 11999.9,
-      "price_max": 11999.9,
-      "price_spread_pct": null,
+      "price_max": 12599.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "072.01.135.91.00": {
@@ -198,17 +254,25 @@
           "url": "https://www.trendyol.com/roomart/vento-aynali-portmanto-takimi-modu-ler-vestiyer-takimi-kapakli-askilikli-ayakkabilik-dolabi-135-cm-p-1278179861?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 12599.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/vento-aynali-portmanto-takimi-moduler-vestiyer-takimi-kapakli-askilikli-ayakkabilik-dolabi-135-cm-p-HBCV0000WOM0IU",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 11999.9,
-      "price_max": 11999.9,
-      "price_spread_pct": null,
+      "price_max": 12599.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "072.01.135.01.00": {
@@ -222,17 +286,25 @@
           "url": "https://www.trendyol.com/roomart/vento-aynali-portmanto-takimi-modu-ler-vestiyer-takimi-kapakli-askilikli-ayakkabilik-dolabi-135-cm-p-1278179663?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 12599.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/vento-aynali-portmanto-takimi-moduler-vestiyer-takimi-kapakli-askilikli-ayakkabilik-dolabi-135-cm-p-HBCV0000WOLVCL",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 11999.9,
-      "price_max": 11999.9,
-      "price_spread_pct": null,
+      "price_max": 12599.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "071.01.163.01.00": {
@@ -246,17 +318,25 @@
           "url": "https://www.trendyol.com/roomart/stella-portmanto-takimi-kapakli-oval-askilikli-dolap-modu-ler-vestiyer-takimi-boy-dolapli-rafli-kapakli-163-cm-p-1278131056?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 17324.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/stella-portmanto-takimi-kapakli-oval-askilikli-dolap-moduler-vestiyer-takimi-boy-dolapli-rafli-kapakli-163-cm-p-HBCV0000WOLITV",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 16499.9,
-      "price_max": 16499.9,
-      "price_spread_pct": null,
+      "price_max": 17324.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "071.01.163.94.00": {
@@ -270,17 +350,25 @@
           "url": "https://www.trendyol.com/roomart/stella-portmanto-takimi-kapakli-oval-askilikli-dolap-modu-ler-vestiyer-takimi-boy-dolapli-rafli-kapakli-163-cm-p-1278130784?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 17324.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/stella-portmanto-takimi-kapakli-oval-askilikli-dolap-moduler-vestiyer-takimi-boy-dolapli-rafli-kapakli-163-cm-p-HBCV0000WOLMNN",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 16499.9,
-      "price_max": 16499.9,
-      "price_spread_pct": null,
+      "price_max": 17324.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "071.01.163.91.00": {
@@ -294,17 +382,25 @@
           "url": "https://www.trendyol.com/roomart/stella-portmanto-takimi-kapakli-oval-askilikli-dolap-modu-ler-vestiyer-takimi-boy-dolapli-rafli-kapakli-163-cm-p-1278129085?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 17324.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/stella-portmanto-takimi-kapakli-oval-askilikli-dolap-moduler-vestiyer-takimi-boy-dolapli-rafli-kapakli-163-cm-p-HBCV0000WOLOB9",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 16499.9,
-      "price_max": 16499.9,
-      "price_spread_pct": null,
+      "price_max": 17324.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "071.02.118.01.00": {
@@ -318,17 +414,25 @@
           "url": "https://www.trendyol.com/roomart/stella-vestiyer-takimi-rafli-kapakli-oval-askilikli-boy-dolabi-modu-ler-portmanto-takimi-p-1278119391?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 11549.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/stella-vestiyer-takimi-rafli-kapakli-oval-askilikli-boy-dolabi-moduler-portmanto-takimi-p-HBCV0000WOK2JW",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 10999.9,
-      "price_max": 10999.9,
-      "price_spread_pct": null,
+      "price_max": 11549.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "071.02.118.94.00": {
@@ -342,17 +446,25 @@
           "url": "https://www.trendyol.com/roomart/stella-vestiyer-takimi-rafli-kapakli-oval-askilikli-boy-dolabi-modu-ler-portmanto-takimi-p-1278119260?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 11549.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/stella-vestiyer-takimi-rafli-kapakli-oval-askilikli-boy-dolabi-moduler-portmanto-takimi-p-HBCV0000WOJYMJ",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 10999.9,
-      "price_max": 10999.9,
-      "price_spread_pct": null,
+      "price_max": 11549.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "071.02.118.91.00": {
@@ -366,17 +478,25 @@
           "url": "https://www.trendyol.com/roomart/stella-vestiyer-takimi-rafli-kapakli-oval-askilikli-boy-dolabi-modu-ler-portmanto-takimi-p-1278118450?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 11549.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/stella-vestiyer-takimi-rafli-kapakli-oval-askilikli-boy-dolabi-moduler-portmanto-takimi-p-HBCV0000WOJZ3V",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 10999.9,
-      "price_max": 10999.9,
-      "price_spread_pct": null,
+      "price_max": 11549.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "2641": {
@@ -510,17 +630,25 @@
           "url": "https://www.trendyol.com/roomart/kurutma-makinesi-dolabi-banyo-dolabi-c-amas-ir-makinesi-dolabi-130x180-cm-p-1273641859?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 6772.4,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/kurutma-makinesi-dolabi-banyo-dolabi-camasir-makinesi-dolabi-130x180-cm-p-HBCV0000WOHWID",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 6449.9,
-      "price_max": 6449.9,
-      "price_spread_pct": null,
+      "price_max": 6772.4,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "064.02.130.56.00": {
@@ -534,17 +662,25 @@
           "url": "https://www.trendyol.com/roomart/kurutma-makinesi-dolabi-banyo-dolabi-c-amas-ir-makinesi-dolabi-130x180-cm-p-1273641591?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 6772.4,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/kurutma-makinesi-dolabi-banyo-dolabi-camasir-makinesi-dolabi-130x180-cm-p-HBCV0000WOHYCB",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 6449.9,
-      "price_max": 6449.9,
-      "price_spread_pct": null,
+      "price_max": 6772.4,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "064.02.130.01.00": {
@@ -558,17 +694,25 @@
           "url": "https://www.trendyol.com/roomart/kurutma-makinesi-dolabi-banyo-dolabi-c-amas-ir-makinesi-dolabi-130x180-cm-p-1273641404?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 6772.4,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/kurutma-makinesi-dolabi-banyo-dolabi-camasir-makinesi-dolabi-130x180-cm-p-HBCV0000WOHT2A",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 6449.9,
-      "price_max": 6449.9,
-      "price_spread_pct": null,
+      "price_max": 6772.4,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "064.02.130.05.00": {
@@ -582,17 +726,25 @@
           "url": "https://www.trendyol.com/roomart/kurutma-makinesi-dolabi-banyo-dolabi-c-amas-ir-makinesi-dolabi-130x180-cm-p-1273640773?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 6772.4,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/kurutma-makinesi-dolabi-banyo-dolabi-camasir-makinesi-dolabi-130x180-cm-p-HBCV0000WOHY7S",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 6449.9,
-      "price_max": 6449.9,
-      "price_spread_pct": null,
+      "price_max": 6772.4,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.140.56.00": {
@@ -606,17 +758,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-140x185-cm-p-1273632116?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13019.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-140x185-cm-p-HBCV0000WOHJJN",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12399.9,
-      "price_max": 12399.9,
-      "price_spread_pct": null,
+      "price_max": 13019.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.140.51.00": {
@@ -630,17 +790,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-140x185-cm-p-1273632085?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13019.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-140x185-cm-p-HBCV0000WOHJHJ",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12399.9,
-      "price_max": 12399.9,
-      "price_spread_pct": null,
+      "price_max": 13019.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.140.05.00": {
@@ -654,17 +822,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-140x185-cm-p-1273632067?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13019.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-140x185-cm-p-HBCV0000WOHII6",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12399.9,
-      "price_max": 12399.9,
-      "price_spread_pct": null,
+      "price_max": 13019.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.140.01.00": {
@@ -678,17 +854,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-140x185-cm-p-1273630806?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13019.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-140x185-cm-p-HBCV0000WOHII3",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12399.9,
-      "price_max": 12399.9,
-      "price_spread_pct": null,
+      "price_max": 13019.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.130.51.00": {
@@ -702,17 +886,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-depolama-dolabi-banyo-boy-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-130x185-cm-p-1273621417?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13649.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-depolama-dolabi-banyo-boy-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-130x185-cm-p-HBCV0000WOH4ZQ",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12999.9,
-      "price_max": 12999.9,
-      "price_spread_pct": null,
+      "price_max": 13649.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.130.56.00": {
@@ -726,17 +918,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-depolama-dolabi-banyo-boy-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-130x185-cm-p-1273621020?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13649.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-depolama-dolabi-banyo-boy-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-130x185-cm-p-HBCV0000WOH5ME",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12999.9,
-      "price_max": 12999.9,
-      "price_spread_pct": null,
+      "price_max": 13649.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.130.05.00": {
@@ -750,17 +950,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-depolama-dolabi-banyo-boy-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-130x185-cm-p-1273619880?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13649.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-depolama-dolabi-banyo-boy-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-130x185-cm-p-HBCV0000WOH72H",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12999.9,
-      "price_max": 12999.9,
-      "price_spread_pct": null,
+      "price_max": 13649.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.130.01.00": {
@@ -774,17 +982,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-depolama-dolabi-banyo-boy-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-130x185-cm-p-1273619689?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13649.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-depolama-dolabi-banyo-boy-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-130x185-cm-p-HBCV0000WOH3WI",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12999.9,
-      "price_max": 12999.9,
-      "price_spread_pct": null,
+      "price_max": 13649.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.115.56.00": {
@@ -798,17 +1014,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-depolama-dolabi-banyo-boy-dolabi-115x185-cm-p-1273600597?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13124.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-depolama-dolabi-banyo-boy-dolabi-115x185-cm-p-HBCV0000WOGSE2",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12499.9,
-      "price_max": 12499.9,
-      "price_spread_pct": null,
+      "price_max": 13124.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.115.51.00": {
@@ -822,17 +1046,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-depolama-dolabi-banyo-boy-dolabi-115x185-cm-p-1273600348?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13124.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-depolama-dolabi-banyo-boy-dolabi-115x185-cm-p-HBCV0000WOGQHJ",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12499.9,
-      "price_max": 12499.9,
-      "price_spread_pct": null,
+      "price_max": 13124.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.115.05.00": {
@@ -846,17 +1078,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-depolama-dolabi-banyo-boy-dolabi-115x185-cm-p-1273599681?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13124.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-depolama-dolabi-banyo-boy-dolabi-115x185-cm-p-HBCV0000WOGQBI",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12499.9,
-      "price_max": 12499.9,
-      "price_spread_pct": null,
+      "price_max": 13124.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.02.115.01.00": {
@@ -870,17 +1110,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-depolama-dolabi-banyo-boy-dolabi-115x185-cm-p-1273597582?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 13124.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-depolama-dolabi-banyo-boy-dolabi-115x185-cm-p-HBCV0000WOGSSO",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 12499.9,
-      "price_max": 12499.9,
-      "price_spread_pct": null,
+      "price_max": 13124.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.22.140.56.00": {
@@ -894,17 +1142,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-140x230-cm-p-1273583988?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 19424.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-140x230-cm-p-HBCV0000WOGMVV",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 18499.9,
-      "price_max": 18499.9,
-      "price_spread_pct": null,
+      "price_max": 19424.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.22.140.01.00": {
@@ -918,17 +1174,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-140x230-cm-p-1273583993?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 19424.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-140x230-cm-p-HBCV0000WOGM9G",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 18499.9,
-      "price_max": 18499.9,
-      "price_spread_pct": null,
+      "price_max": 19424.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.22.140.05.00": {
@@ -942,17 +1206,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-140x230-cm-p-1273583277?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 19424.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-140x230-cm-p-HBCV0000WOGKV1",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 18499.9,
-      "price_max": 18499.9,
-      "price_spread_pct": null,
+      "price_max": 19424.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.22.140.51.00": {
@@ -966,17 +1238,25 @@
           "url": "https://www.trendyol.com/roomart/banyo-dolabi-c-amas-ir-makinesi-dolabi-kurutma-makinesi-dolabi-140x230-cm-p-1273583185?merchantId=362387&filterOverPriceListings=false",
           "on_sale": true,
           "price_final": false
+        },
+        "hb": {
+          "price": 19424.9,
+          "list_price": null,
+          "url": "https://www.hepsiburada.com/banyo-dolabi-camasir-makinesi-dolabi-kurutma-makinesi-dolabi-140x230-cm-p-HBCV0000WOGL8U",
+          "on_sale": true,
+          "price_final": false
         }
       },
       "reviews": {},
       "total_reviews": 0,
       "present_on": [
+        "hb",
         "trendyol"
       ],
-      "platform_count": 1,
+      "platform_count": 2,
       "price_min": 18499.9,
-      "price_max": 18499.9,
-      "price_spread_pct": null,
+      "price_max": 19424.9,
+      "price_spread_pct": 5.0,
       "price_conflict": false
     },
     "063.22.130.01.00": {
@@ -43057,7 +43337,7 @@
           "price_final": false
         },
         "n11": {
-          "price": 13600.0,
+          "price": 16584.9,
           "list_price": 16584.9,
           "url": "https://www.n11.com/urun/lotus-lavabolu-mdf-95-cm-banyo-dolabi-aynali-dlp-atlantik-cam-66882313",
           "on_sale": true,
@@ -43076,10 +43356,10 @@
         "n11"
       ],
       "platform_count": 2,
-      "price_min": 13600.0,
-      "price_max": 16274.9,
-      "price_spread_pct": 19.7,
-      "price_conflict": true
+      "price_min": 16274.9,
+      "price_max": 16584.9,
+      "price_spread_pct": 1.9,
+      "price_conflict": false
     },
     "2087": {
       "stock_code": "2087",
@@ -43798,7 +44078,7 @@
           "price_final": false
         },
         "n11": {
-          "price": 13050.0,
+          "price": 14874.9,
           "list_price": 15914.9,
           "url": "https://www.n11.com/urun/banos-tm3-lavabolu-beyaz-85-cm-aynali-banyo-dolabi-takimi-beyaz-18441272",
           "on_sale": true,
@@ -43812,9 +44092,9 @@
         "n11"
       ],
       "platform_count": 2,
-      "price_min": 13050.0,
+      "price_min": 14874.9,
       "price_max": 17809.9,
-      "price_spread_pct": 36.5,
+      "price_spread_pct": 19.7,
       "price_conflict": true
     },
     "1319": {
@@ -44286,7 +44566,7 @@
           "price_final": false
         },
         "n11": {
-          "price": 11000.0,
+          "price": 12519.9,
           "list_price": 13499.9,
           "url": "https://www.n11.com/urun/banos-tm3-lavabolu-beyaz-65-cm-aynali-banyo-dolabi-takimi-beyaz-18439543",
           "on_sale": true,
@@ -44300,9 +44580,9 @@
         "n11"
       ],
       "platform_count": 2,
-      "price_min": 11000.0,
+      "price_min": 12519.9,
       "price_max": 14989.9,
-      "price_spread_pct": 36.3,
+      "price_spread_pct": 19.7,
       "price_conflict": true
     },
     "1157": {
